@@ -1,5 +1,5 @@
 # Only for creating the local development database, see `npm run dev:functions`.
-# The deployed site gets its DB binding from the Cloudflare dashboard.
+# The deployed site uses ../wrangler.toml instead.
 name = "joe-downloads-dev"
 compatibility_date = "2026-01-01"
 

@@ -8,6 +8,7 @@
     "dev:public": "npx @11ty/eleventy --serve -- --public",
     "dev:functions": "npm run build && npx wrangler d1 execute joe-downloads --local --config db/wrangler.toml --persist-to .wrangler/state --file db/schema.sql --yes && npx wrangler pages dev _site --d1 DB=local-joe-downloads --persist-to .wrangler/state",
     "build": "npx @11ty/eleventy",
+    "setup:cloudflare": "node scripts/setup-cloudflare.js",
     "sync-files": "node scripts/sync-files.js",
     "test": "node --test"
   },

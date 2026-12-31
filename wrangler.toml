@@ -1,0 +1,9 @@
+# Settings for the Cloudflare Pages project. These replace the ones in the
+# dashboard on each deploy. `npm run setup:cloudflare` adds the database.
+name = "joe-editor-web"
+pages_build_output_dir = "_site"
+compatibility_date = "2026-01-01"
+
+# Previews have no database, so that they don't count downloads.
+[env.preview]
+d1_databases = []

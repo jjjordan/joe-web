@@ -84,17 +84,38 @@ all-time counts from `data/sourceforge-downloads.json`, matched by checksum
 since the files may be organized differently there. To refresh those, run
 `node scripts/snapshot-sourceforge.js`.
 
-To set up the database, create a D1 database named `joe-downloads`, run
-`db/schema.sql` in its console, and bind it as `DB` in the settings of the
-Pages project. Leave it out of the preview environment to not count downloads
-there. Everything but the live counts works without it.
+The database is set up once, see below. Previews don't have it so that they
+don't affect the counts. Everything but the live counts works without it.
+
+### Cloudflare setup
+
+`wrangler.toml` has the settings of the Pages project, and replaces the ones
+in the dashboard on each deploy. To create the database, add it to
+`wrangler.toml` and create its tables:
+
+```sh
+	% npx wrangler login
+	% npm run setup:cloudflare
+```
+
+Then commit `wrangler.toml`. The ID in it isn't a secret. This can be run again
+safely, such as after adding a table to `db/schema.sql`.
+
+The key for syncing from R2 has to be created in the dashboard, under R2's API
+tokens. Then store it for the deploys, which prompts for the values:
+
+```sh
+	% gh secret set R2_ACCESS_KEY_ID
+	% gh secret set R2_SECRET_ACCESS_KEY
+```
 
 ### Moving files
 
 Our own counts are stored by path, so adding files needs nothing special but
 moving or renaming one restarts its count. (SourceForge's counts are matched by
 checksum and follow the file.) If files have to move, deploy the new index and
-then migrate the counts by running this in the D1 console for each file:
+then migrate the counts by running this for each file, with `npx wrangler d1 execute joe-downloads
+--remote --file moved.sql`:
 
 ```sql
 INSERT INTO totals (path, n) SELECT 'new/path', n FROM totals WHERE path = 'old/path'
