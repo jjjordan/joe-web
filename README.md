@@ -54,4 +54,43 @@ The `versions.yml` file specifies releases, download links, and release tags
 When a new release is added, start by adding it there, and then rerunning
 `npm run build` as above.
 
+## Downloads
+
+The pages under `/files/` are generated from `data/files.json`, an index of
+the R2 bucket that holds the released files. It is committed so that the site
+can be built without access to the bucket. To add files, upload them with
+`rclone` (which keeps their original dates in the `mtime` metadata), then
+update the index and commit it:
+
+```sh
+	% export CLOUDFLARE_ACCOUNT_ID=... R2_ACCESS_KEY_ID=... R2_SECRET_ACCESS_KEY=...
+	% npm run sync-files
+```
+
+This needs an R2 API token with "Object Read only" permission on that one
+bucket. Deploys from `main` also sync first, without committing, if the
+`R2_ACCESS_KEY_ID` and `R2_SECRET_ACCESS_KEY` repository secrets are set. To
+list new files without a commit, run the "Publish site" workflow by hand.
+
+`data/downloads.config.json` has the name of the bucket, and the public URL of
+its files where `{path}` stands for the path of the file.
+
+### Download counts
+
+Links go to `/download/<path>`, a Cloudflare Pages Function that counts the
+download in a D1 database and redirects to the file. `/api/downloads` returns
+the counts, which the pages load when viewed. They include SourceForge's
+all-time counts from `data/sourceforge-downloads.json`. To refresh those, run
+`node scripts/snapshot-sourceforge.js`.
+
+To set up the database, create a D1 database named `joe-downloads`, run
+`db/schema.sql` in its console, and bind it as `DB` in the settings of the
+Pages project. Leave it out of the preview environment to not count downloads
+there. Everything but the live counts works without it.
+
+`npm run dev` doesn't run the functions. Use `npm run dev:functions` to build
+the site and serve it with them and a local database.
+
+## Publishing to SourceForge
+
 `./publish.sh` automates building the site and rsync'ing it to SourceForge.

@@ -8,6 +8,7 @@ import moment from "moment";
 
 import * as gitutils from './lib/gitutils.js';
 import * as md from './lib/md.js';
+import { formatSize } from './lib/downloads.js';
 
 const require = createRequire(import.meta.url);
 
@@ -29,6 +30,7 @@ export default async function(eleventyConfig) {
   // Filters, data
   eleventyConfig.addGlobalData("md", () => md.render);
   eleventyConfig.addGlobalData("formatTime", () => (data, fmt) => moment.utc(data).format(fmt));
+  eleventyConfig.addGlobalData("formatSize", () => formatSize);
   eleventyConfig.addGlobalData("extractVersionChanges", () => md.extractVersionChanges);
   eleventyConfig.addFilter("stripTOC", md.stripTOC);
 
@@ -48,11 +50,15 @@ export default async function(eleventyConfig) {
 
   // Asset Passthrough
   eleventyConfig.addPassthroughCopy("src/assets");
+  eleventyConfig.addPassthroughCopy("src/robots.txt");
   eleventyConfig.addPassthroughCopy({
     "node_modules/bootstrap/dist/js/bootstrap.bundle.min.js": "js/bootstrap.bundle.min.js",
     "node_modules/tocbot/dist/tocbot.min.js": "js/tocbot.min.js",
     "img/favicon.ico": "img/favicon.ico",
   });
+
+  // Rebuild after syncing the file index
+  eleventyConfig.addWatchTarget("data/");
 
   // Initialize git
   eleventyConfig.on("eleventy.before", gitutils.initRepo);

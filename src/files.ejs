@@ -1,0 +1,71 @@
+---
+pagination:
+  data: folders
+  size: 1
+  alias: folder
+
+permalink: "files/<%- folder.path && folder.path + '/' %>index.html"
+layout: "files.njk"
+
+eleventyComputed:
+  title: "<%- folder.path || 'Files' %>"
+---
+<nav class="pt-3" aria-label="breadcrumb">
+  <ol class="breadcrumb">
+<% folder.breadcrumbs.forEach((crumb, i) => { %>
+<% if (i < folder.breadcrumbs.length - 1) { %>
+    <li class="breadcrumb-item"><a href="<%= crumb.href %>"><%= crumb.name %></a></li>
+<% } else { %>
+    <li class="breadcrumb-item active" aria-current="page"><%= crumb.name %></li>
+<% } %>
+<% }) %>
+  </ol>
+</nav>
+
+<table class="table table-hover files">
+  <thead>
+    <tr>
+      <th scope="col">Name</th>
+      <th scope="col">Modified</th>
+      <th scope="col" class="text-end">Size</th>
+      <th scope="col" class="text-end d-none d-md-table-cell">Downloads</th>
+      <th scope="col" class="text-end d-none d-md-table-cell">Last 7 days</th>
+    </tr>
+  </thead>
+  <tbody>
+<% for (const item of folder.folders) { %>
+    <tr data-folder="<%= item.path %>">
+      <th scope="row"><svg class="folder-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M1 3.5A1.5 1.5 0 0 1 2.5 2h3l2 2h6A1.5 1.5 0 0 1 15 5.5v7a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 1 12.5z"/></svg><a href="<%= item.href %>"><%= item.name %></a></th>
+      <td class="text-nowrap"><time datetime="<%= item.modified %>" title="<%= formatTime(item.modified, 'YYYY-MM-DD HH:mm:ss') %> UTC"><%= formatTime(item.modified, 'YYYY-MM-DD') %></time></td>
+      <td></td>
+      <td class="text-end d-none d-md-table-cell" data-count="total"><%= item.total.toLocaleString('en-US') %></td>
+      <td class="text-end d-none d-md-table-cell" data-count="week"></td>
+    </tr>
+<% } %>
+<% for (const item of folder.files) { %>
+    <tr data-file="<%= item.path %>">
+      <th scope="row">
+        <a href="<%= item.href %>" rel="nofollow"><%= item.name %></a>
+        <details>
+          <summary>Checksums</summary>
+          <dl>
+            <dt>SHA-256</dt><dd><code><%= item.sha256 %></code></dd>
+            <dt>SHA-1</dt><dd><code><%= item.sha1 %></code></dd>
+            <dt>MD5</dt><dd><code><%= item.md5 %></code></dd>
+          </dl>
+        </details>
+      </th>
+      <td class="text-nowrap"><time datetime="<%= item.modified %>" title="<%= formatTime(item.modified, 'YYYY-MM-DD HH:mm:ss') %> UTC"><%= formatTime(item.modified, 'YYYY-MM-DD') %></time></td>
+      <td class="text-end text-nowrap" title="<%= item.size.toLocaleString('en-US') %> bytes"><%= formatSize(item.size) %></td>
+      <td class="text-end d-none d-md-table-cell" data-count="total"><%= item.total.toLocaleString('en-US') %></td>
+      <td class="text-end d-none d-md-table-cell" data-count="week"></td>
+    </tr>
+<% } %>
+  </tbody>
+</table>
+
+<p class="small text-muted d-none d-md-block">Download counts include SourceForge downloads up to <%= formatTime(downloads.sourceforgeAsOf, 'DD MMM YYYY') %>.</p>
+<% if (folder.readme) { %>
+<hr>
+<%- md(folder.readme) %>
+<% } %>

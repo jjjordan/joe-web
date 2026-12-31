@@ -5,6 +5,8 @@ on:
     branches:
       - main
   pull_request: {}
+  # Run by hand after uploading files to R2, to list them without a commit.
+  workflow_dispatch: {}
 
 permissions:
   contents: read
@@ -26,11 +28,20 @@ jobs:
       - name: Install dependencies
         run: npm install
 
+      # The committed index is used as is for pull requests, or if this fails.
+      - name: Sync file index from R2
+        if: github.event_name != 'pull_request'
+        env:
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+        run: npm run sync-files || echo "::warning::Could not sync files from R2, using the committed data/files.json"
+
       - name: Build site
         run: npm run build
 
       - name: Publish site
-        if: github.event_name == 'push' || github.event.pull_request.head.repo.full_name == github.repository
+        if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
         id: deploy
         uses: cloudflare/wrangler-action@9acf94ace14e7dc412b076f2c5c20b8ce93c79cd # v3
         with:

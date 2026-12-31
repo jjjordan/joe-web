@@ -6,13 +6,17 @@
   "scripts": {
     "dev": "npx @11ty/eleventy --serve",
     "dev:public": "npx @11ty/eleventy --serve -- --public",
-    "build": "npx @11ty/eleventy"
+    "dev:functions": "npm run build && npx wrangler d1 execute joe-downloads --local --config db/wrangler.toml --persist-to .wrangler/state --file db/schema.sql --yes && npx wrangler pages dev _site --d1 DB=local-joe-downloads --persist-to .wrangler/state",
+    "build": "npx @11ty/eleventy",
+    "sync-files": "node scripts/sync-files.js",
+    "test": "node --test"
   },
   "author": "John J. Jordan <jj@jjjordan.io>",
   "license": "ISC",
   "dependencies": {
     "@11ty/eleventy": "^3.1.5",
     "@11ty/eleventy-plugin-ejs": "^1.0.0",
+    "aws4fetch": "^1.0.20",
     "bootstrap": "5.3.8",
     "bootswatch": "5.3.8",
     "isomorphic-git": "^1.37.5",

@@ -26,6 +26,32 @@ h2, h3, .nav-target {
   scroll-margin-top: var(--nav-height, 85px);
 }
 
+// File listings
+
+.files {
+  th[scope="row"] {
+    font-weight: normal;
+    word-break: break-word;
+  }
+
+  .folder-icon {
+    width: 1em;
+    height: 1em;
+    margin-right: 0.4em;
+    vertical-align: -0.1em;
+    fill: $secondary;
+  }
+
+  details {
+    font-size: $font-size-sm;
+    color: $text-muted;
+  }
+
+  dl {
+    margin: 0;
+  }
+}
+
 // TOCbot
 
 @import "tocbot/src/scss/_tocbot-core"; 

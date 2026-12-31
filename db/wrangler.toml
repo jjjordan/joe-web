@@ -1,0 +1,9 @@
+# Only for creating the local development database, see `npm run dev:functions`.
+# The deployed site gets its DB binding from the Cloudflare dashboard.
+name = "joe-downloads-dev"
+compatibility_date = "2026-01-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "joe-downloads"
+database_id = "local-joe-downloads"

@@ -1,0 +1,27 @@
+---
+layout: "content.njk"
+---
+{{ content | safe }}
+
+{% if downloads.live %}
+{% js %}
+// The page is built with SourceForge's totals, replace them with current ones.
+fetch('/api/downloads').then(res => res.ok ? res.json() : Promise.reject(res.status)).then(counts => {
+  const show = (row, [total, week]) => {
+    row.querySelector('[data-count=total]').textContent = total.toLocaleString('en-US');
+    row.querySelector('[data-count=week]').textContent = week.toLocaleString('en-US');
+  };
+
+  document.querySelectorAll('[data-file]').forEach(row => {
+    if (counts[row.dataset.file]) {
+      show(row, counts[row.dataset.file]);
+    }
+  });
+
+  document.querySelectorAll('[data-folder]').forEach(row => {
+    const inside = Object.keys(counts).filter(path => path.startsWith(row.dataset.folder + '/'));
+    show(row, inside.reduce(([total, week], path) => [total + counts[path][0], week + counts[path][1]], [0, 0]));
+  });
+}).catch(err => console.warn('Live download counts are unavailable', err));
+{% endjs %}
+{% endif %}

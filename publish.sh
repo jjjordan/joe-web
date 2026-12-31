@@ -23,7 +23,8 @@ echo ''
 
 # Ensure clean build
 rm -rf _site
-npm run build || exit $?
+# SourceForge can't run the download counter, so link directly to the files.
+DIRECT_DOWNLOADS=1 npm run build || exit $?
 
 echo ''
 echo ===
