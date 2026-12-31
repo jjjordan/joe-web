@@ -1,4 +1,4 @@
 {
-  "bucket": null,
-  "downloadUrl": "https://sourceforge.net/projects/joe-editor/files/{path}/download"
+  "bucket": "downloads",
+  "downloadUrl": "https://downloads.joe-editor.org/{path}"
 }
