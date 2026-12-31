@@ -89,6 +89,24 @@ To set up the database, create a D1 database named `joe-downloads`, run
 Pages project. Leave it out of the preview environment to not count downloads
 there. Everything but the live counts works without it.
 
+### Moving files
+
+Our own counts are stored by path, so adding files needs nothing special but
+moving or renaming one restarts its count. (SourceForge's counts are matched by
+checksum and follow the file.) If files have to move, deploy the new index and
+then migrate the counts by running this in the D1 console for each file:
+
+```sql
+INSERT INTO totals (path, n) SELECT 'new/path', n FROM totals WHERE path = 'old/path'
+  ON CONFLICT DO UPDATE SET n = n + excluded.n;
+INSERT INTO daily (day, path, n) SELECT day, 'new/path', n FROM daily WHERE path = 'old/path'
+  ON CONFLICT DO UPDATE SET n = n + excluded.n;
+DELETE FROM totals WHERE path = 'old/path';
+DELETE FROM daily WHERE path = 'old/path';
+```
+
+### Local development
+
 `npm run dev` doesn't run the functions. Use `npm run dev:functions` to build
 the site and serve it with them and a local database.
 
