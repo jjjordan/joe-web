@@ -1,6 +1,6 @@
 import fs from 'node:fs/promises';
 
-import { buildFolders, downloadUrl, encodePath } from '../../lib/downloads.js';
+import { buildFolders, downloadUrl, encodePath, matchSourceforge } from '../../lib/downloads.js';
 
 const DATA = new URL('../../data/', import.meta.url);
 
@@ -10,12 +10,13 @@ async function read(name) {
 
 export default async function() {
     const config = await read('downloads.config.json');
-    const sourceforge = await read('sourceforge-downloads.json');
+    const files = await read('files.json');
+    const { totals } = matchSourceforge(files, await read('sourceforge-downloads.json'));
 
     // Hosts without Pages Functions can't count downloads, so link past them.
     const linkFor = process.env.DIRECT_DOWNLOADS
         ? path => downloadUrl(config, path)
         : path => `/download/${encodePath(path)}`;
 
-    return buildFolders(await read('files.json'), { linkFor, totals: sourceforge.downloads });
+    return buildFolders(files, { linkFor, totals });
 }

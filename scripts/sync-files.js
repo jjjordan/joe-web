@@ -3,9 +3,11 @@
 
 import fs from 'node:fs/promises';
 
+import { matchSourceforge } from '../lib/downloads.js';
 import { buildIndex, connect } from '../lib/r2.js';
 
 const INDEX = new URL('../data/files.json', import.meta.url);
+const SNAPSHOT = new URL('../data/sourceforge-downloads.json', import.meta.url);
 const CONFIG = new URL('../data/downloads.config.json', import.meta.url);
 
 const env = process.env;
@@ -48,3 +50,11 @@ for (const path of before.keys()) {
     console.log(`removed  ${path}`);
 }
 console.log(`Indexed ${files.length} files.`);
+
+const { unmatched } = matchSourceforge(files, JSON.parse(await fs.readFile(SNAPSHOT, 'utf8')));
+if (unmatched.length) {
+    console.log(`\nNot in the bucket, so their SourceForge downloads aren't shown:`);
+    for (const { path, downloads } of unmatched) {
+        console.log(`${String(downloads).padStart(8)}  ${path}`);
+    }
+}

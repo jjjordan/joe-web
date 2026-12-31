@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 
-import { buildFolders, downloadUrl, formatSize } from '../lib/downloads.js';
+import { buildFolders, downloadUrl, formatSize, matchSourceforge } from '../lib/downloads.js';
 import { buildIndex, modifiedTime, parseListing } from '../lib/r2.js';
 
 const UPLOADED = '2026-05-01T10:00:00.123Z';
@@ -29,6 +29,24 @@ test('folders list newest first, dated by their newest file', () => {
     assert.equal(get('new/deep').readme, 'hello');
     assert.equal(get('old').readme, null);
     assert.deepEqual(get('new/deep').breadcrumbs.map(b => b.name), ['Files', 'new', 'deep']);
+});
+
+test('SourceForge counts follow moved files', () => {
+    const files = [
+        { path: 'copy/same.gz', sha256: 'A' },
+        { path: 'moved/renamed.gz', sha256: 'B' },
+        { path: 'old/changed.gz', sha256: 'new' },
+        { path: 'same.gz', sha256: 'A' },
+    ];
+    const { totals, unmatched } = matchSourceforge(files, {
+        downloads: [
+            { path: 'same.gz', sha256: 'A', downloads: 10 },
+            { path: 'old/original.gz', sha256: 'B', downloads: 5 },
+            { path: 'old/changed.gz', sha256: 'old', downloads: 3 },
+        ],
+    });
+    assert.deepEqual(totals, { 'same.gz': 10, 'moved/renamed.gz': 5 });
+    assert.deepEqual(unmatched.map(entry => entry.path), ['old/changed.gz']);
 });
 
 test('download URLs are escaped', () => {

@@ -2,9 +2,12 @@
 // every file. All-time includes the downloads from SourceForge.
 
 import files from '../../data/files.json';
-import sourceforge from '../../data/sourceforge-downloads.json';
+import snapshot from '../../data/sourceforge-downloads.json';
+import { matchSourceforge } from '../../lib/downloads.js';
 
 const MAX_AGE = 5 * 60; // seconds
+
+const sourceforge = matchSourceforge(files, snapshot).totals;
 
 export async function onRequestGet({ request, env, waitUntil }) {
     const cache = caches.default;
@@ -31,7 +34,7 @@ export async function onRequestGet({ request, env, waitUntil }) {
 
     const counts = Object.fromEntries(files.map(({ path }) => [
         path,
-        [(sourceforge.downloads[path] || 0) + (totals.get(path) || 0), week.get(path) || 0],
+        [(sourceforge[path] || 0) + (totals.get(path) || 0), week.get(path) || 0],
     ]));
 
     const response = Response.json(counts, { headers: { 'cache-control': `public, max-age=${MAX_AGE}` } });

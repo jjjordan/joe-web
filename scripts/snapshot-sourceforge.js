@@ -45,7 +45,7 @@ for (let path; (path = queue.shift()) !== undefined;) {
 found.sort((a, b) => (a.full_path < b.full_path ? -1 : 1));
 await save('sourceforge-downloads.json', {
     asOf: new Date().toISOString().slice(0, 10),
-    downloads: Object.fromEntries(found.map(entry => [entry.full_path, entry.downloads])),
+    downloads: found.map(({ full_path: path, sha256, downloads }) => ({ path, sha256, downloads })),
 });
 console.log(`Saved download counts for ${found.length} files.`);
 

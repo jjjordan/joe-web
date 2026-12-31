@@ -80,7 +80,8 @@ its files where `{path}` stands for the path of the file.
 Links go to `/download/<path>`, a Cloudflare Pages Function that counts the
 download in a D1 database and redirects to the file. `/api/downloads` returns
 the counts, which the pages load when viewed. They include SourceForge's
-all-time counts from `data/sourceforge-downloads.json`. To refresh those, run
+all-time counts from `data/sourceforge-downloads.json`, matched by checksum
+since the files may be organized differently there. To refresh those, run
 `node scripts/snapshot-sourceforge.js`.
 
 To set up the database, create a D1 database named `joe-downloads`, run

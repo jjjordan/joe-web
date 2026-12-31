@@ -1,103 +1,495 @@
 {
   "asOf": "2026-12-31",
-  "downloads": {
-    "Historic/joehist-1/joehist-1.tar.bz2": 2082,
-    "JOE additional macros/HTML macros 1.0/joem-html-1.0.tar.gz": 1781,
-    "JOE for BeOS_i386/joe-2.9.8-pre1/joe-2.9.8pre1-beos-bin.tar.gz": 1772,
-    "JOE for Debian/joe-2.9.8/joe_2.9.8-1_i386.deb": 7274,
-    "JOE for MacOS X/joe-2.9.8/joe_Editor-v2.9.8.dmg.gz": 5145,
-    "JOE for MacOS X/joe-3.3/joe_Editor-v3.3-MacOSX.tgz": 6100,
-    "JOE for Mandrake/joe-2.9.7/joe-2.9.7-1mdk.i686.rpm": 4578,
-    "JOE for Redhat sources/JOE-2.9.7pre2/joe-2.9.7-pre2.src.rpm": 207,
-    "JOE for Redhat sources/joe-2.9.6/joe-2.9.6-1.src.rpm": 435,
-    "JOE for Redhat sources/joe-2.9.7/joe-2.9.7-1.src.rpm": 2193,
-    "JOE for Redhat sources/joe-2.9.7pre3/joe-2.9.7-pre3.src.rpm": 192,
-    "JOE for Redhat/joe-2.9.4/joe-2.9.4-1.i386.rpm": 2283,
-    "JOE for Redhat/joe-2.9.7/joe-2.9.7-1.i386.rpm": 23034,
-    "JOE for Slackware 8/joe-2.9.7/joe-2.9.7-i386-1.tgz": 2096,
-    "JOE for Windows/3.8/joewin-pdb-3.8.zip": 59,
-    "JOE for Windows/3.8/joewin-src-3.8.zip": 74,
-    "JOE for Windows/3.8/joewin.msi": 241,
-    "JOE for Windows/4.1/joewin-4.1-pdb.zip": 162,
-    "JOE for Windows/4.1/joewin-4.1-src.zip": 144,
-    "JOE for Windows/4.1/joewin.msi": 1705,
-    "JOE for Windows/4.1/standalone/cjoe.exe": 80,
-    "JOE for Windows/4.1/standalone/jmacs.exe": 84,
-    "JOE for Windows/4.1/standalone/joe.exe": 268,
-    "JOE for Windows/4.1/standalone/jpico.exe": 112,
-    "JOE for Windows/4.1/standalone/jstar.exe": 90,
-    "JOE for Windows/4.3/Standalone/cjoe.exe": 37,
-    "JOE for Windows/4.3/Standalone/jmacs.exe": 44,
-    "JOE for Windows/4.3/Standalone/joe.exe": 120,
-    "JOE for Windows/4.3/Standalone/jpico.exe": 39,
-    "JOE for Windows/4.3/Standalone/jstar.exe": 61,
-    "JOE for Windows/4.3/dbg/joewin-4.3-pdb.zip": 25,
-    "JOE for Windows/4.3/joewin-4.3-src.zip": 65,
-    "JOE for Windows/4.3/joewin.msi": 528,
-    "JOE for Windows/4.4/Standalone/cjoe.exe": 89,
-    "JOE for Windows/4.4/Standalone/jmacs.exe": 78,
-    "JOE for Windows/4.4/Standalone/joe.exe": 333,
-    "JOE for Windows/4.4/Standalone/jpico.exe": 74,
-    "JOE for Windows/4.4/Standalone/jstar.exe": 100,
-    "JOE for Windows/4.4/dbg/joewin-4.4-pdb.zip": 30,
-    "JOE for Windows/4.4/joewin-4.4-src.zip": 174,
-    "JOE for Windows/4.4/joewin.msi": 1516,
-    "JOE for Windows/4.5/Standalone/cjoe.exe": 73,
-    "JOE for Windows/4.5/Standalone/jmacs.exe": 92,
-    "JOE for Windows/4.5/Standalone/joe.exe": 338,
-    "JOE for Windows/4.5/Standalone/jpico.exe": 63,
-    "JOE for Windows/4.5/Standalone/jstar.exe": 93,
-    "JOE for Windows/4.5/dbg/joewin-4.5-pdb.zip": 27,
-    "JOE for Windows/4.5/joewin-4.5-src.zip": 181,
-    "JOE for Windows/4.5/joewin-4.5.msi": 1669,
-    "JOE for Windows/4.6/Standalone/cjoe.exe": 424,
-    "JOE for Windows/4.6/Standalone/jmacs.exe": 467,
-    "JOE for Windows/4.6/Standalone/joe.exe": 1664,
-    "JOE for Windows/4.6/Standalone/jpico.exe": 400,
-    "JOE for Windows/4.6/Standalone/jstar.exe": 606,
-    "JOE for Windows/4.6/dbg/joewin-4.6-pdb.zip": 92,
-    "JOE for Windows/4.6/joewin-4.6-src.zip": 1620,
-    "JOE for Windows/4.6/joewin-4.6.msi": 22639,
-    "JOE for Windows/README.md": 105,
-    "JOE sources/2.9.1/joe-2.9.1.tgz": 654,
-    "JOE sources/2.9/joe-2.9.tgz": 573,
-    "JOE sources/joe-2.9.2/joe-2.9.2.tgz": 326,
-    "JOE sources/joe-2.9.4/joe-2.9.4.tgz": 1075,
-    "JOE sources/joe-2.9.5/joe-2.9.5.tgz": 1638,
-    "JOE sources/joe-2.9.6/joe-2.9.6.tgz": 6099,
-    "JOE sources/joe-2.9.7-pre0/joe-2.9.7-pre0.tgz": 441,
-    "JOE sources/joe-2.9.7-pre1/joe-2.9.7-pre1.tgz": 1586,
-    "JOE sources/joe-2.9.7-pre3/joe-2.9.7-pre3.tgz": 348,
-    "JOE sources/joe-2.9.7/joe-2.9.7.tgz": 9540,
-    "JOE sources/joe-2.9.7pre2/joe-2.9.7-pre2.tgz": 328,
-    "JOE sources/joe-2.9.8-pre1/joe-2.9.8-pre1.tgz": 9394,
-    "JOE sources/joe-2.9.8/joe-2.9.8.tar.gz": 9378,
-    "JOE sources/joe-3.0/joe-3.0.tar.gz": 4973,
-    "JOE sources/joe-3.1/joe-3.1.tar.gz": 32117,
-    "JOE sources/joe-3.2/joe-3.2.tar.gz": 3340,
-    "JOE sources/joe-3.3/joe-3.3.tar.gz": 13235,
-    "JOE sources/joe-3.4/joe-3.4.tar.gz": 1958,
-    "JOE sources/joe-3.5/joe-3.5.tar.gz": 31604,
-    "JOE sources/joe-3.6/joe-3.6.tar.gz": 1059,
-    "JOE sources/joe-3.7/joe-3.7.tar.gz": 114027,
-    "JOE sources/joe-3.8/joe-3.8.tar.gz": 418,
-    "JOE sources/joe-4.0/joe-4.0.tar.gz": 15690,
-    "JOE sources/joe-4.1/joe-4.1.tar.gz": 7582,
-    "JOE sources/joe-4.2/joe-4.2.tar.gz": 9183,
-    "JOE sources/joe-4.3/joe-4.3.tar.gz": 8359,
-    "JOE sources/joe-4.4/joe-4.4.tar.gz": 17578,
-    "JOE sources/joe-4.5/joe-4.5.tar.gz": 4550,
-    "JOE sources/joe-4.6/joe-4.6.tar.gz": 147961,
-    "JOE sources/joe-4.7/joe-4.7.tar.gz": 295,
-    "JOE sources/joe-4.8/joe-4.8.tar.gz": 3124,
-    "OldFiles/joe-2.9.6-1.i386.rpm": 130,
-    "OldFiles/joe-2.9.6-2.i386.deb": 61,
-    "OldFiles/joe-2.9.6-pre-0.tgz": 63,
-    "OldFiles/joe-2.9.6-pre1.tgz": 57,
-    "OldFiles/joe-2.9.6-pre2.tgz": 46,
-    "OldFiles/joe-2.9.6-slack.tgz": 42,
-    "OldFiles/joe-2.9.6-win32.zip": 241,
-    "OldFiles/joe-2.9.6re2-win32.zip": 315,
-    "OldFiles/joe-2.9.8-MacOSX.pkg.tgz": 114
-  }
+  "downloads": [
+    {
+      "path": "Historic/joehist-1/joehist-1.tar.bz2",
+      "sha256": "2ae59a0f8aac7f25cac4bd86550950dd6ffe56ae7418ab91e33c5a5daf79edc8",
+      "downloads": 2082
+    },
+    {
+      "path": "JOE additional macros/HTML macros 1.0/joem-html-1.0.tar.gz",
+      "sha256": "ac63f1a59d0203e7274c6e89ea0950ecfefb679cb291c7c821861f66805c0278",
+      "downloads": 1781
+    },
+    {
+      "path": "JOE for BeOS_i386/joe-2.9.8-pre1/joe-2.9.8pre1-beos-bin.tar.gz",
+      "sha256": "8a2487c1fddd7863840f298c6bb6544ce5b687a92ec2f0e95a140d53fa118f15",
+      "downloads": 1772
+    },
+    {
+      "path": "JOE for Debian/joe-2.9.8/joe_2.9.8-1_i386.deb",
+      "sha256": "71ae446478d0a383a76ed820cc4b51e7778254def5f7cb006b0e5e47bd318dd6",
+      "downloads": 7274
+    },
+    {
+      "path": "JOE for MacOS X/joe-2.9.8/joe_Editor-v2.9.8.dmg.gz",
+      "sha256": "eb543cc01d809f0ff2340a7f05f7e2dafeb6dc7bfbfb7fe0eba8f304e17b8872",
+      "downloads": 5145
+    },
+    {
+      "path": "JOE for MacOS X/joe-3.3/joe_Editor-v3.3-MacOSX.tgz",
+      "sha256": "715bc20d9e788c4bbebce72fab10450b125902e2e0abae66e243d0e0211b0adb",
+      "downloads": 6100
+    },
+    {
+      "path": "JOE for Mandrake/joe-2.9.7/joe-2.9.7-1mdk.i686.rpm",
+      "sha256": "ca5a41107cb067f8e9887f2996b96495367ae715a03cd98a8c15c0bc4d274ee4",
+      "downloads": 4578
+    },
+    {
+      "path": "JOE for Redhat sources/JOE-2.9.7pre2/joe-2.9.7-pre2.src.rpm",
+      "sha256": "c963bad4c76b6d01fea21e041508e395885297c64fc8316cc81430dc9612b1e8",
+      "downloads": 207
+    },
+    {
+      "path": "JOE for Redhat sources/joe-2.9.6/joe-2.9.6-1.src.rpm",
+      "sha256": "bf84dcf3df533d6ecf62a9938534feffdd75fcd45387bc313fc08e364f2d06e9",
+      "downloads": 435
+    },
+    {
+      "path": "JOE for Redhat sources/joe-2.9.7/joe-2.9.7-1.src.rpm",
+      "sha256": "09042761da1b398d53f45b906936e1262c5ef287a12e7997ee3bb056ee92d92e",
+      "downloads": 2193
+    },
+    {
+      "path": "JOE for Redhat sources/joe-2.9.7pre3/joe-2.9.7-pre3.src.rpm",
+      "sha256": "4287ad7f607d05d6b064b56447830d182262df12da7f97f08f49b2b672b11a8f",
+      "downloads": 192
+    },
+    {
+      "path": "JOE for Redhat/joe-2.9.4/joe-2.9.4-1.i386.rpm",
+      "sha256": "4399d1611764d93dbbda5d1dc84f69fe7ff3717ec8208d45c72d91b791bd2fc2",
+      "downloads": 2283
+    },
+    {
+      "path": "JOE for Redhat/joe-2.9.7/joe-2.9.7-1.i386.rpm",
+      "sha256": "b5c6bfa91008f945c2d3b112f5d30e9b28bdb4fd029742d281a7cf13f68a01c7",
+      "downloads": 23034
+    },
+    {
+      "path": "JOE for Slackware 8/joe-2.9.7/joe-2.9.7-i386-1.tgz",
+      "sha256": "3527a9ccb8dbaaa72aa940a6616aacc6f7faad08ebb3a96a3686ad38361afdf2",
+      "downloads": 2096
+    },
+    {
+      "path": "JOE for Windows/3.8/joewin-pdb-3.8.zip",
+      "sha256": "5b05038876aec62b687967b5949e154e1acbbecb1c65ba18dbc1f4bdb3493d88",
+      "downloads": 59
+    },
+    {
+      "path": "JOE for Windows/3.8/joewin-src-3.8.zip",
+      "sha256": "8fe16b729c4b1191a345c4b58430b4185b16e45e001408ac981db33153026edd",
+      "downloads": 74
+    },
+    {
+      "path": "JOE for Windows/3.8/joewin.msi",
+      "sha256": "3482c10638e4f120b859a479388ff329f04a7f09c73686c7928ffb533dce7333",
+      "downloads": 241
+    },
+    {
+      "path": "JOE for Windows/4.1/joewin-4.1-pdb.zip",
+      "sha256": "176418c11c0fe169d182d6367b05a9a4c336c3825ec864e7c9eea9591295e010",
+      "downloads": 162
+    },
+    {
+      "path": "JOE for Windows/4.1/joewin-4.1-src.zip",
+      "sha256": "06910c95444cde5d8da07eb484a59bc18f0bda8dd270bdc47a8090be50a566e5",
+      "downloads": 144
+    },
+    {
+      "path": "JOE for Windows/4.1/joewin.msi",
+      "sha256": "ec39a336055816c2ef0cf3932de625f71c6865cbbbcdb57a81aeeecee03ae8ab",
+      "downloads": 1705
+    },
+    {
+      "path": "JOE for Windows/4.1/standalone/cjoe.exe",
+      "sha256": "80dc2a4ea06002c5af7a79c1b44c95cb120ede92d8cf9da416fdeace4bdfa265",
+      "downloads": 80
+    },
+    {
+      "path": "JOE for Windows/4.1/standalone/jmacs.exe",
+      "sha256": "b188c46e147cc4ed8ba59752235c6328b6599400e3d630d62f5efd2a59206850",
+      "downloads": 84
+    },
+    {
+      "path": "JOE for Windows/4.1/standalone/joe.exe",
+      "sha256": "0db66f2387323077ebe8bbca654d0e98af5fe92af5653a2796c78a965e6960d6",
+      "downloads": 268
+    },
+    {
+      "path": "JOE for Windows/4.1/standalone/jpico.exe",
+      "sha256": "6039f1f031c1af99bba6c23d0fe70ab4ffda1cc33807ae917bc6cb622f2e6316",
+      "downloads": 112
+    },
+    {
+      "path": "JOE for Windows/4.1/standalone/jstar.exe",
+      "sha256": "4f8b473ab8eb1d22819e97b2baea54786ceffebf51f1ec6d557f52c066c24b37",
+      "downloads": 90
+    },
+    {
+      "path": "JOE for Windows/4.3/Standalone/cjoe.exe",
+      "sha256": "d6323924d9b08e89d6393eb44874a0e3f658a9388c20d1757443108758ef94ce",
+      "downloads": 37
+    },
+    {
+      "path": "JOE for Windows/4.3/Standalone/jmacs.exe",
+      "sha256": "b03d71adf84d34eb886a2eda34542fb3160c7a240e1ecc5e649cbfa53b6e5bba",
+      "downloads": 44
+    },
+    {
+      "path": "JOE for Windows/4.3/Standalone/joe.exe",
+      "sha256": "66a71e53e9e93f16897fc4a6a6fce7cbf673a91d9ea0c2f5191738fcf0631515",
+      "downloads": 120
+    },
+    {
+      "path": "JOE for Windows/4.3/Standalone/jpico.exe",
+      "sha256": "0b7f03a829294a072e7f7739f75f3ee3d3c4744946a2b17da613f59d7054d598",
+      "downloads": 39
+    },
+    {
+      "path": "JOE for Windows/4.3/Standalone/jstar.exe",
+      "sha256": "49243d7fc51a9d1fd36deaab5d90c1cdde87e7b6ef245c1584bd86311cdb0fae",
+      "downloads": 61
+    },
+    {
+      "path": "JOE for Windows/4.3/dbg/joewin-4.3-pdb.zip",
+      "sha256": "0ebbd571b318661137fbbafa9ad625d34556fe85caf7aa8cf4647666bdb7d148",
+      "downloads": 25
+    },
+    {
+      "path": "JOE for Windows/4.3/joewin-4.3-src.zip",
+      "sha256": "682c9116f93fb65b0012895b14e9070396938d019948484d631eed103d377c82",
+      "downloads": 65
+    },
+    {
+      "path": "JOE for Windows/4.3/joewin.msi",
+      "sha256": "b317062e5f1e651995ceb03f4e2813735b2bffc095fcff111672e9170ca65baa",
+      "downloads": 528
+    },
+    {
+      "path": "JOE for Windows/4.4/Standalone/cjoe.exe",
+      "sha256": "24c7209260c569f1104ed307d0da0c014cb86db3c44499e98492f7310e2f3730",
+      "downloads": 89
+    },
+    {
+      "path": "JOE for Windows/4.4/Standalone/jmacs.exe",
+      "sha256": "1cb0067f9b87900fb3b80405ef9b51de25a3292031c82aab165237faa292622a",
+      "downloads": 78
+    },
+    {
+      "path": "JOE for Windows/4.4/Standalone/joe.exe",
+      "sha256": "722d908ce0045de187a1bde4b284ce79b24da2320e575946caf5e47b81568f99",
+      "downloads": 333
+    },
+    {
+      "path": "JOE for Windows/4.4/Standalone/jpico.exe",
+      "sha256": "d8b471b8276a4aa0aa5f04c8c988d52b4d4908a145370a330c73fa7df6718a00",
+      "downloads": 74
+    },
+    {
+      "path": "JOE for Windows/4.4/Standalone/jstar.exe",
+      "sha256": "a0de4dc6e281af27675b81b73de09f0712e58f4a9c323f90007f3b9c1c644106",
+      "downloads": 100
+    },
+    {
+      "path": "JOE for Windows/4.4/dbg/joewin-4.4-pdb.zip",
+      "sha256": "984ff49002b024c50d24b947d9a1950ab71f02a16a2a90a5dd591e54db0e5c1e",
+      "downloads": 30
+    },
+    {
+      "path": "JOE for Windows/4.4/joewin-4.4-src.zip",
+      "sha256": "f08f566a633d78822bbc8b99fa5f7cb7e95ba007fa692454021fca6528205544",
+      "downloads": 174
+    },
+    {
+      "path": "JOE for Windows/4.4/joewin.msi",
+      "sha256": "f6e921e392fb143892ec3af983918907fef9dec66a31ccd70ce1688153c95a46",
+      "downloads": 1516
+    },
+    {
+      "path": "JOE for Windows/4.5/Standalone/cjoe.exe",
+      "sha256": "47a83025acfcef91bfe4e934d78d3d0c1627fc73a3c1034a5e06987ad2440637",
+      "downloads": 73
+    },
+    {
+      "path": "JOE for Windows/4.5/Standalone/jmacs.exe",
+      "sha256": "84810deccbb1138eec0b50039991e63cd0ac0ff591d67ef19eed30aee49ea82e",
+      "downloads": 92
+    },
+    {
+      "path": "JOE for Windows/4.5/Standalone/joe.exe",
+      "sha256": "001161a2bf67908aef1d169915f93b8c602d3856e4623b9241484ef6ecc93f3c",
+      "downloads": 338
+    },
+    {
+      "path": "JOE for Windows/4.5/Standalone/jpico.exe",
+      "sha256": "bb4b5f683242f6341c875564abbd5f47a4ed4e687cc50add98b23170cbdb2ea2",
+      "downloads": 63
+    },
+    {
+      "path": "JOE for Windows/4.5/Standalone/jstar.exe",
+      "sha256": "73e158958209f1187719350794b84bf2236e5e060ecfe99e03abb323dede771c",
+      "downloads": 93
+    },
+    {
+      "path": "JOE for Windows/4.5/dbg/joewin-4.5-pdb.zip",
+      "sha256": "d71049cf7173fd1d96c397daa6c3435cf79e5433bacca9174835794cf7c67b5f",
+      "downloads": 27
+    },
+    {
+      "path": "JOE for Windows/4.5/joewin-4.5-src.zip",
+      "sha256": "a9c2edc0d78ad8b3b4a60daab7c25fca170ebd7f4395cc2215ee057f20e40df4",
+      "downloads": 181
+    },
+    {
+      "path": "JOE for Windows/4.5/joewin-4.5.msi",
+      "sha256": "786f333182d378b4fe819e752862cab154bbab0ff89ea9a3e0ab4b8f7f464580",
+      "downloads": 1669
+    },
+    {
+      "path": "JOE for Windows/4.6/Standalone/cjoe.exe",
+      "sha256": "ca778874ca06e7afda23d726b17a7ee13de76777b754448692226d96458b255f",
+      "downloads": 424
+    },
+    {
+      "path": "JOE for Windows/4.6/Standalone/jmacs.exe",
+      "sha256": "ade5151d7e407a98ff80b050c244d8a826bb0c908a06d50e71183905e81461d2",
+      "downloads": 467
+    },
+    {
+      "path": "JOE for Windows/4.6/Standalone/joe.exe",
+      "sha256": "fe97f3cc074008644d5af75cd776b5b67d1c627093b5e8a3c329aa68790682fd",
+      "downloads": 1664
+    },
+    {
+      "path": "JOE for Windows/4.6/Standalone/jpico.exe",
+      "sha256": "ca5bd93a35bf0325cc55309ecc0e5855e633b9417d597e162db3a1f6733462a5",
+      "downloads": 400
+    },
+    {
+      "path": "JOE for Windows/4.6/Standalone/jstar.exe",
+      "sha256": "07ed95722746890ef18266ac820cd32dec7f168f26c9a779918445d62ec71cbc",
+      "downloads": 606
+    },
+    {
+      "path": "JOE for Windows/4.6/dbg/joewin-4.6-pdb.zip",
+      "sha256": "ae22624ecbf014f16f357b5b08b9f98931df42f4946aa7a819d428a75ce796b6",
+      "downloads": 92
+    },
+    {
+      "path": "JOE for Windows/4.6/joewin-4.6-src.zip",
+      "sha256": "8ef020989a22b3725aefa9925ab3887d070342c1dc7a9118dec6332b6ff6059a",
+      "downloads": 1620
+    },
+    {
+      "path": "JOE for Windows/4.6/joewin-4.6.msi",
+      "sha256": "637abcb142fa14ba7e0233c626fd68e91ca2eaf2f7045bdd704f50a5ef1c9f7a",
+      "downloads": 22639
+    },
+    {
+      "path": "JOE for Windows/README.md",
+      "sha256": "f7a0e7120d686dd2e8884931fae2760e0dc7195bed2460eaa74ae51415a24c60",
+      "downloads": 105
+    },
+    {
+      "path": "JOE sources/2.9.1/joe-2.9.1.tgz",
+      "sha256": "c7cf2bbc5166f4139248ef45a0c4178e326208602d034dc1e1b0509dfcd4ca51",
+      "downloads": 654
+    },
+    {
+      "path": "JOE sources/2.9/joe-2.9.tgz",
+      "sha256": "cba1bd027e55a8a6598c33546a9dec697cc893654c6a2f756008e9ad51fead57",
+      "downloads": 573
+    },
+    {
+      "path": "JOE sources/joe-2.9.2/joe-2.9.2.tgz",
+      "sha256": "180df8505491ea91006d22e3af82c298d4307fe73504e107ad13d331c8964154",
+      "downloads": 326
+    },
+    {
+      "path": "JOE sources/joe-2.9.4/joe-2.9.4.tgz",
+      "sha256": "f24aac80aaecbf69857910494881ffbb340c7d1b6af56b92024d72b36d2b7edd",
+      "downloads": 1075
+    },
+    {
+      "path": "JOE sources/joe-2.9.5/joe-2.9.5.tgz",
+      "sha256": "3a20f4e95e09f7317f1227d227c28fba68b946c36fc150b475d7ec4f8f3788ec",
+      "downloads": 1638
+    },
+    {
+      "path": "JOE sources/joe-2.9.6/joe-2.9.6.tgz",
+      "sha256": "25bc27fbdb2f0e775dbe831d5d466aa363f35888fa342319b2d2716b838c2151",
+      "downloads": 6099
+    },
+    {
+      "path": "JOE sources/joe-2.9.7-pre0/joe-2.9.7-pre0.tgz",
+      "sha256": "6e34ee6843be6998383a176d2f7966fb17c5757c600e4959283380904d869f34",
+      "downloads": 441
+    },
+    {
+      "path": "JOE sources/joe-2.9.7-pre1/joe-2.9.7-pre1.tgz",
+      "sha256": "ac12675cb7e27d8738fedb0434b288aa2884d6004f26e07ef8b170aac98eccce",
+      "downloads": 1586
+    },
+    {
+      "path": "JOE sources/joe-2.9.7-pre3/joe-2.9.7-pre3.tgz",
+      "sha256": "4802aa2111cd9e704dd9edf75337e678047d25b26f32eed405ce98d2131ad45f",
+      "downloads": 348
+    },
+    {
+      "path": "JOE sources/joe-2.9.7/joe-2.9.7.tgz",
+      "sha256": "1737d0a7b4c53d1c41d01bd4de74e468b6ea26bbd7d449b5de2b9d684bd1c7cd",
+      "downloads": 9540
+    },
+    {
+      "path": "JOE sources/joe-2.9.7pre2/joe-2.9.7-pre2.tgz",
+      "sha256": "7c8681a9370de5998370232b1889d2cd20f7ba457cc88e6d52c89f332492eadc",
+      "downloads": 328
+    },
+    {
+      "path": "JOE sources/joe-2.9.8-pre1/joe-2.9.8-pre1.tgz",
+      "sha256": "7243d215686f96855baa82d008fc83896d6e6ec98d60d990cf7001d16afe41dd",
+      "downloads": 9394
+    },
+    {
+      "path": "JOE sources/joe-2.9.8/joe-2.9.8.tar.gz",
+      "sha256": "af1093a21f54d3c63278af7ac4b2479cc78afbf75dec6862eda6c19eb8b198a1",
+      "downloads": 9378
+    },
+    {
+      "path": "JOE sources/joe-3.0/joe-3.0.tar.gz",
+      "sha256": "3675e282e9f9a2a317b44f7e8f7ad13c61639c38be0f1e99ef1690a9a4aeb56f",
+      "downloads": 4973
+    },
+    {
+      "path": "JOE sources/joe-3.1/joe-3.1.tar.gz",
+      "sha256": "252390e4bc687957f09f334095904c8cc53b39c7b663ed47861ae1d11aef5946",
+      "downloads": 32117
+    },
+    {
+      "path": "JOE sources/joe-3.2/joe-3.2.tar.gz",
+      "sha256": "8bc493dac57be8774826867c08283324763f97ac53d45d544122da4b80bb79cf",
+      "downloads": 3340
+    },
+    {
+      "path": "JOE sources/joe-3.3/joe-3.3.tar.gz",
+      "sha256": "80d13c552488c3bcf7d8ae1d71a94a17bea5935e9a23925b02e664252d293c39",
+      "downloads": 13235
+    },
+    {
+      "path": "JOE sources/joe-3.4/joe-3.4.tar.gz",
+      "sha256": "802cf016fe0077a4567c70ba2221b59f2f1e341444fbe6d4280c52c7c8f7bbc3",
+      "downloads": 1958
+    },
+    {
+      "path": "JOE sources/joe-3.5/joe-3.5.tar.gz",
+      "sha256": "a295f1c5e0cb0f0ae0446c419a248517cb04ae1881f982964a7a7595cde9f2e6",
+      "downloads": 31604
+    },
+    {
+      "path": "JOE sources/joe-3.6/joe-3.6.tar.gz",
+      "sha256": "3fc26cea065f9908bfee840b775cf428e4e5abd7ce0ddac6b89e59b983150251",
+      "downloads": 1059
+    },
+    {
+      "path": "JOE sources/joe-3.7/joe-3.7.tar.gz",
+      "sha256": "cae456e1ad5a8c1d3c94920a3416c2347277739b260e3494d3bc0f2b9b73106f",
+      "downloads": 114027
+    },
+    {
+      "path": "JOE sources/joe-3.8/joe-3.8.tar.gz",
+      "sha256": "595eea7b7641a3a395e763b586fdfc61dbb776cc4281cfba3438dd35cfdda2d0",
+      "downloads": 418
+    },
+    {
+      "path": "JOE sources/joe-4.0/joe-4.0.tar.gz",
+      "sha256": "c556adff77fd97bf1b86198de6cb82e0b92cda18579c4fef6c83b608d2ed2915",
+      "downloads": 15690
+    },
+    {
+      "path": "JOE sources/joe-4.1/joe-4.1.tar.gz",
+      "sha256": "816211b2bd951f792de3602afd74ea4b51612fffdd9bc24a7808660053fef6db",
+      "downloads": 7582
+    },
+    {
+      "path": "JOE sources/joe-4.2/joe-4.2.tar.gz",
+      "sha256": "bc5da64bc5683ab7b2962a33214b3537ea17ff6528a3c60ba170359e31e86974",
+      "downloads": 9183
+    },
+    {
+      "path": "JOE sources/joe-4.3/joe-4.3.tar.gz",
+      "sha256": "985d6a8f943a06e64165996c24d7fecaeae8c59efb52998a49b3fb4b8a3e26e1",
+      "downloads": 8359
+    },
+    {
+      "path": "JOE sources/joe-4.4/joe-4.4.tar.gz",
+      "sha256": "a5704828bbca29acb9e200414fef522c66cdf9ce28150f402d6767da43460979",
+      "downloads": 17578
+    },
+    {
+      "path": "JOE sources/joe-4.5/joe-4.5.tar.gz",
+      "sha256": "51104aa34d8650be3fa49f2204672a517688c9e6ec47e68f1ea85de88e36cadf",
+      "downloads": 4550
+    },
+    {
+      "path": "JOE sources/joe-4.6/joe-4.6.tar.gz",
+      "sha256": "495a0a61f26404070fe8a719d80406dc7f337623788e445b92a9f6de512ab9de",
+      "downloads": 147961
+    },
+    {
+      "path": "JOE sources/joe-4.7/joe-4.7.tar.gz",
+      "sha256": "712b23a83a3757a93d2b4a76325b9dabba554c182b209d2675537c272867fcba",
+      "downloads": 295
+    },
+    {
+      "path": "JOE sources/joe-4.8/joe-4.8.tar.gz",
+      "sha256": "6995b28ee20dcdbbcb5a45a4c110642dc96d67748aea27450c74cdb4dd07cc20",
+      "downloads": 3124
+    },
+    {
+      "path": "OldFiles/joe-2.9.6-1.i386.rpm",
+      "sha256": "6151a68b33928ab82ee2e4c5813685c0e4abd8960a3fde07305d5b353cc4aa2e",
+      "downloads": 130
+    },
+    {
+      "path": "OldFiles/joe-2.9.6-2.i386.deb",
+      "sha256": "913875a8e429513d0f550771deaf370b00b3f455207bb0319e1dd884e5c43e48",
+      "downloads": 61
+    },
+    {
+      "path": "OldFiles/joe-2.9.6-pre-0.tgz",
+      "sha256": "6adf01a17de23ada88834eac0923a395d0ec4552164f327eec181ba57d0a828a",
+      "downloads": 63
+    },
+    {
+      "path": "OldFiles/joe-2.9.6-pre1.tgz",
+      "sha256": "4146fff2a4027c3d7c44b18352717761c6b30a0fe51ee3ed9d5d5f25e4fca428",
+      "downloads": 57
+    },
+    {
+      "path": "OldFiles/joe-2.9.6-pre2.tgz",
+      "sha256": "7ac9ceabd211f8d5e13731731970d8c96166a534513b525895e34b2eebe2e824",
+      "downloads": 46
+    },
+    {
+      "path": "OldFiles/joe-2.9.6-slack.tgz",
+      "sha256": "e87dfbae02d61c1838c04e00862341f0fdc1a6aecd49ffeda343e827bd3be9ca",
+      "downloads": 42
+    },
+    {
+      "path": "OldFiles/joe-2.9.6-win32.zip",
+      "sha256": "5c7884f9b9f5721cc82b7295dc43e5679da1aff1189253f43b507a2842a3c8de",
+      "downloads": 241
+    },
+    {
+      "path": "OldFiles/joe-2.9.6re2-win32.zip",
+      "sha256": "d96fa8e87b7807b2a57dd66071fd8d54bacf410131fff62781ea07a58fa51d50",
+      "downloads": 315
+    },
+    {
+      "path": "OldFiles/joe-2.9.8-MacOSX.pkg.tgz",
+      "sha256": "89acea6e0a7ee11d37998cb15ad5de80fe213d844bea9b9d5cef29596e40bbc2",
+      "downloads": 114
+    }
+  ]
 }
