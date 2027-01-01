@@ -3,7 +3,10 @@ import { fileURLToPath } from 'node:url';
 import * as path from 'node:path';
 import * as yaml from 'js-yaml';
 
+import { makeLinker } from '../../lib/downloads.js';
+
 const FILENAME = '../../versions.yml';
+const DATA = '../../data';
 
 function vcmp(x, y) {
     var xparts = x.split(".");
@@ -26,10 +29,29 @@ function vcmp(x, y) {
     }
 }
 
+// Replaces the paths of the downloads in versions.yml with links to them.
+async function linkDownloads(versionInfo, dataDir) {
+    const read = async name => JSON.parse(await fs.readFile(path.join(dataDir, name), 'utf8'));
+    const files = (await read('files.json')).map(file => file.path);
+    const linkFor = makeLinker(await read('downloads.config.json'), { direct: !!process.env.DIRECT_DOWNLOADS });
+
+    for (const [version, { downloads }] of Object.entries(versionInfo)) {
+        for (const [name, target] of Object.entries(downloads)) {
+            const exists = target.endsWith('/') ? files.some(file => file.startsWith(target)) : files.includes(target);
+            if (!exists) {
+                throw new Error(`versions.yml: "${target}" (${version} ${name}) isn't in data/files.json. Upload it to R2, then run "npm run sync-files".`);
+            }
+            downloads[name] = linkFor(target);
+        }
+    }
+}
+
 export default async function() {
     const dir = path.dirname(fileURLToPath(import.meta.url));
     const file = path.resolve(dir, FILENAME);
     var versionInfo = yaml.load(await fs.readFile(file, 'utf8'));
+
+    await linkDownloads(versionInfo, path.resolve(dir, DATA));
 
     var versions = Object.keys(versionInfo);
     versions.sort(vcmp);

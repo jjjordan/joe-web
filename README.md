@@ -50,9 +50,10 @@ pulled.  Markdowns are pulled from release tags in that repository.
 
 ## Release management
 
-The `versions.yml` file specifies releases, download links, and release tags 
-When a new release is added, start by adding it there, and then rerunning
-`npm run build` as above.
+The `versions.yml` file specifies releases, the paths of their downloads on R2,
+and release tags. To add a release, upload its files and update the index as
+described under "Downloads", add it to `versions.yml`, and then rerun
+`npm run build` as above. The build fails if a download isn't in the index.
 
 ## Downloads
 

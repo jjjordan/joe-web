@@ -2,14 +2,14 @@
   release:
     unix: 2026-04-23
   downloads:
-    unix: "https://sourceforge.net/projects/joe-editor/files/JOE%20sources/joe-4.8/joe-4.8.tar.gz/download"
+    unix: "sources/joe-4.8/joe-4.8.tar.gz"
   git:
     unix: "releases/joe-4.8"
 "4.7":
   release:
     unix: 2026-04-08
   downloads:
-    unix: "https://sourceforge.net/projects/joe-editor/files/JOE%20sources/joe-4.7/joe-4.7.tar.gz/download"
+    unix: "sources/joe-4.7/joe-4.7.tar.gz"
   git:
     unix: "releases/joe-4.7"
 "4.6":
@@ -17,10 +17,10 @@
     unix: 2018-01-10
     windows: 2018-05-15
   downloads:
-    unix: "https://sourceforge.net/projects/joe-editor/files/JOE%20sources/joe-4.6/joe-4.6.tar.gz/download"
-    windows: "https://sourceforge.net/projects/joe-editor/files/JOE%20for%20Windows/4.6/joewin-4.6.msi/download"
-    windowsSrc: "https://sourceforge.net/projects/joe-editor/files/JOE%20for%20Windows/4.6/joewin-4.6-src.zip/download"
-    windowsStandalone: "https://sourceforge.net/projects/joe-editor/files/JOE%20for%20Windows/4.6/Standalone/"
+    unix: "sources/joe-4.6/joe-4.6.tar.gz"
+    windows: "binaries/windows/joe-4.6/joewin-4.6.msi"
+    windowsSrc: "binaries/windows/joe-4.6/joewin-4.6-src.zip"
+    windowsStandalone: "binaries/windows/joe-4.6/Standalone/"
   git:
     unix: "releases/joe-4.6"
     windows: "releases/joe-4.6-windows"
@@ -29,10 +29,10 @@
     unix: 2017-09-24
     windows: 2017-09-24
   downloads:
-    unix: "https://sourceforge.net/projects/joe-editor/files/JOE%20sources/joe-4.5/joe-4.5.tar.gz/download"
-    windows: "https://sourceforge.net/projects/joe-editor/files/JOE%20for%20Windows/4.5/joewin-4.5.msi/download"
-    windowsSrc: "https://sourceforge.net/projects/joe-editor/files/JOE%20for%20Windows/4.5/joewin-4.5-src.zip/download"
-    windowsStandalone: "https://sourceforge.net/projects/joe-editor/files/JOE%20for%20Windows/4.5/Standalone/"
+    unix: "sources/joe-4.5/joe-4.5.tar.gz"
+    windows: "binaries/windows/joe-4.5/joewin-4.5.msi"
+    windowsSrc: "binaries/windows/joe-4.5/joewin-4.5-src.zip"
+    windowsStandalone: "binaries/windows/joe-4.5/Standalone/"
   git:
     unix: "releases/joe-4.5"
     windows: "releases/joe-4.5-windows"
@@ -41,10 +41,10 @@
     unix: 2017-01-22
     windows: 2017-01-22
   downloads: 
-    unix: "https://sourceforge.net/projects/joe-editor/files/JOE%20sources/joe-4.4/joe-4.4.tar.gz/download"
-    windows: "https://sourceforge.net/projects/joe-editor/files/JOE%20for%20Windows/4.4/joewin.msi/download"
-    windowsSrc: "https://sourceforge.net/projects/joe-editor/files/JOE%20for%20Windows/4.4/joewin-4.4-src.zip/download"
-    windowsStandalone: "https://sourceforge.net/projects/joe-editor/files/JOE%20for%20Windows/4.4/Standalone/"
+    unix: "sources/joe-4.4/joe-4.4.tar.gz"
+    windows: "binaries/windows/joe-4.4/joewin.msi"
+    windowsSrc: "binaries/windows/joe-4.4/joewin-4.4-src.zip"
+    windowsStandalone: "binaries/windows/joe-4.4/Standalone/"
   git:
     unix: "releases/joe-4.4"
     windows: "releases/joe-4.4-windows"
@@ -53,10 +53,10 @@
     unix: 2016-08-31
     windows: 2016-11-11
   downloads: 
-    unix: "https://sourceforge.net/projects/joe-editor/files/JOE%20sources/joe-4.3/joe-4.3.tar.gz/download"
-    windows: "https://sourceforge.net/projects/joe-editor/files/JOE%20for%20Windows/4.3/joewin.msi/download"
-    windowsSrc: "https://sourceforge.net/projects/joe-editor/files/JOE%20for%20Windows/4.3/joewin-4.3-src.zip/download"
-    windowsStandalone: "https://sourceforge.net/projects/joe-editor/files/JOE%20for%20Windows/4.3/Standalone/"
+    unix: "sources/joe-4.3/joe-4.3.tar.gz"
+    windows: "binaries/windows/joe-4.3/joewin.msi"
+    windowsSrc: "binaries/windows/joe-4.3/joewin-4.3-src.zip"
+    windowsStandalone: "binaries/windows/joe-4.3/Standalone/"
   git:
     unix: "releases/joe-4.3"
     windows: "releases/joe-4.3-windows"
@@ -64,7 +64,7 @@
   release:
     unix: 2016-03-06
   downloads: 
-    unix: "https://sourceforge.net/projects/joe-editor/files/JOE%20sources/joe-4.2/joe-4.2.tar.gz/download"
+    unix: "sources/joe-4.2/joe-4.2.tar.gz"
   git:
     unix: "releases/joe-4.2"
 "4.1":
@@ -72,9 +72,9 @@
     unix: 2015-09-08
     windows: 2016-03-28
   downloads: 
-    unix: "https://sourceforge.net/projects/joe-editor/files/JOE%20sources/joe-4.1/joe-4.1.tar.gz/download"
-    windows: "https://sourceforge.net/projects/joe-editor/files/JOE%20for%20Windows/4.1/joewin.msi/download"
-    windowsSrc: "https://sourceforge.net/projects/joe-editor/files/JOE%20for%20Windows/4.1/joewin-4.1-src.zip/download"
+    unix: "sources/joe-4.1/joe-4.1.tar.gz"
+    windows: "binaries/windows/joe-4.1/joewin.msi"
+    windowsSrc: "binaries/windows/joe-4.1/joewin-4.1-src.zip"
   git:
     unix: "releases/joe-4.1"
     windows: "releases/joe-4.1-windows"
@@ -82,7 +82,7 @@
   release:
     unix: 2015-03-22
   downloads: 
-    unix: "https://sourceforge.net/projects/joe-editor/files/JOE%20sources/joe-4.0/joe-4.0.tar.gz/download"
+    unix: "sources/joe-4.0/joe-4.0.tar.gz"
   git:
     unix: "releases/joe-4.0"
 "3.8":
@@ -90,9 +90,9 @@
     unix: 2015-03-22
     windows: 2015-03-22
   downloads: 
-    unix: "https://sourceforge.net/projects/joe-editor/files/JOE%20sources/joe-3.8/joe-3.8.tar.gz/download"
-    windows: "https://sourceforge.net/projects/joe-editor/files/JOE%20for%20Windows/3.8/joewin.msi/download"
-    windowsSrc: "https://sourceforge.net/projects/joe-editor/files/JOE%20for%20Windows/3.8/joewin-src-3.8.zip/download"
+    unix: "sources/joe-3.8/joe-3.8.tar.gz"
+    windows: "binaries/windows/joe-3.8/joewin.msi"
+    windowsSrc: "binaries/windows/joe-3.8/joewin-src-3.8.zip"
   git:
     unix: "releases/joe-3.8"
     windows: "releases/joe-3.8-windows"

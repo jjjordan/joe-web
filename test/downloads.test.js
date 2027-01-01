@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 
-import { buildFolders, downloadUrl, formatSize, matchSourceforge } from '../lib/downloads.js';
+import { buildFolders, downloadUrl, formatSize, makeLinker, matchSourceforge } from '../lib/downloads.js';
 import { buildIndex, modifiedTime, parseListing } from '../lib/r2.js';
 
 const UPLOADED = '2026-05-01T10:00:00.123Z';
@@ -51,6 +51,13 @@ test('SourceForge counts follow moved files', () => {
 
 test('download URLs are escaped', () => {
     assert.equal(downloadUrl({ downloadUrl: 'https://f.example/{path}' }, "A b/c#$&+(1)'s.gz"), 'https://f.example/A%20b/c%23%24%26%2B%281%29%27s.gz');
+});
+
+test('links go through the counter unless direct', () => {
+    const config = { downloadUrl: 'https://f.example/{path}' };
+    assert.equal(makeLinker(config)('a b/c.gz'), '/download/a%20b/c.gz');
+    assert.equal(makeLinker(config, { direct: true })('a b/c.gz'), 'https://f.example/a%20b/c.gz');
+    assert.equal(makeLinker(config, { direct: true })('a b/'), '/files/a%20b/');
 });
 
 test('sizes', () => {
