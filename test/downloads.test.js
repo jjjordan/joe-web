@@ -85,15 +85,16 @@ function fakeBucket(contents) {
 test('the index only downloads new or changed files', async () => {
     const hi = { body: 'hi', etag: '49f68a5c8493ec2c0bf489821c21fc3b' };
     const multipart = { body: 'hi', etag: 'abc-2' };
-    const contents = { 'a.txt': hi, 'big.bin': multipart, 'README.md': hi, 'dir/': { body: '', etag: 'x' } };
+    const contents = { 'a.txt': hi, 'big.bin': multipart, 'README.md': hi, 'dir/': { body: '', etag: 'x' },
+        'sub/dir/c.txt': hi, 'sub': { body: '', etag: 'x' }, 'sub/dir': { body: '', etag: 'x' } };
 
     const first = fakeBucket(contents);
     const index = await buildIndex(first);
-    assert.deepEqual(index.map(f => f.path), ['README.md', 'a.txt', 'big.bin']);
+    assert.deepEqual(index.map(f => f.path), ['README.md', 'a.txt', 'big.bin', 'sub/dir/c.txt']);
     assert.equal(index[0].text, 'hi');
     assert.equal(index[2].etag, 'abc-2');
     assert.equal(index[2].md5, hi.etag);
-    assert.equal(first.fetched.length, 3);
+    assert.equal(first.fetched.length, 4);
 
     const second = fakeBucket(contents);
     assert.deepEqual(await buildIndex(second, index), index);
