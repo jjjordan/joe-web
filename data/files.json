@@ -1,22 +1,14 @@
 [
   {
-    "path": "Historic/joehist-1/joehist-1.tar.bz2",
-    "size": 453971,
-    "modified": "2006-06-06T02:33:09Z",
-    "md5": "f40072a57c907a7a640a9058f4c02bc0",
-    "sha1": "bde6508e6076a2f9a6cc969ef27d3f2d3ec2ab58",
-    "sha256": "2ae59a0f8aac7f25cac4bd86550950dd6ffe56ae7418ab91e33c5a5daf79edc8"
+    "path": "binaries",
+    "size": 0,
+    "modified": "2026-06-11T09:19:08Z",
+    "md5": "d41d8cd98f00b204e9800998ecf8427e",
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
-    "path": "JOE additional macros/HTML macros 1.0/joem-html-1.0.tar.gz",
-    "size": 1853,
-    "modified": "2004-03-17T21:07:03Z",
-    "md5": "37ce6e9ab613501e72c7fdc54a79609e",
-    "sha1": "306ca6e163bf62a51ebf9f82788797adeb2a5379",
-    "sha256": "ac63f1a59d0203e7274c6e89ea0950ecfefb679cb291c7c821861f66805c0278"
-  },
-  {
-    "path": "JOE for BeOS_i386/joe-2.9.8-pre1/joe-2.9.8pre1-beos-bin.tar.gz",
+    "path": "binaries/old/JOE for BeOS_i386/joe-2.9.8-pre1/joe-2.9.8pre1-beos-bin.tar.gz",
     "size": 157951,
     "modified": "2002-04-26T08:37:34Z",
     "md5": "5c61a8afa80f66556af7caf31c52ec6f",
@@ -24,7 +16,31 @@
     "sha256": "8a2487c1fddd7863840f298c6bb6544ce5b687a92ec2f0e95a140d53fa118f15"
   },
   {
-    "path": "JOE for Debian/joe-2.9.8/joe_2.9.8-1_i386.deb",
+    "path": "binaries/old/JOE for Cygwin/joe-2.9.6/joe-2.9.6-win32.zip",
+    "size": 385367,
+    "modified": "2001-04-19T12:31:42Z",
+    "md5": "835bc105c3e5c506d686ee5b2c6bc314",
+    "sha1": "d9ccb02935e9ce2e31ff59ebf9fb646b3b7d7b54",
+    "sha256": "5c7884f9b9f5721cc82b7295dc43e5679da1aff1189253f43b507a2842a3c8de"
+  },
+  {
+    "path": "binaries/old/JOE for Cygwin/joe-2.9.6/joe-2.9.6re2-win32.zip",
+    "size": 438597,
+    "modified": "2001-04-24T10:42:53Z",
+    "md5": "784ee97b4ee952e53e3317babd5b90b7",
+    "sha1": "3a133178369db18370b7cd1db232dc79c657de05",
+    "sha256": "d96fa8e87b7807b2a57dd66071fd8d54bacf410131fff62781ea07a58fa51d50"
+  },
+  {
+    "path": "binaries/old/JOE for Debian/joe-2.9.6/joe-2.9.6-2.i386.deb",
+    "size": 121680,
+    "modified": "2001-04-26T12:07:23Z",
+    "md5": "d827371e9c94a561a0617537bebf50dd",
+    "sha1": "26d9040c82e356fb165edaac02128c9f9708596d",
+    "sha256": "913875a8e429513d0f550771deaf370b00b3f455207bb0319e1dd884e5c43e48"
+  },
+  {
+    "path": "binaries/old/JOE for Debian/joe-2.9.8/joe_2.9.8-1_i386.deb",
     "size": 146552,
     "modified": "2003-08-15T17:54:53Z",
     "md5": "d9354f26c65438075c3d2980c822e7a7",
@@ -32,7 +48,15 @@
     "sha256": "71ae446478d0a383a76ed820cc4b51e7778254def5f7cb006b0e5e47bd318dd6"
   },
   {
-    "path": "JOE for MacOS X/joe-2.9.8/joe_Editor-v2.9.8.dmg.gz",
+    "path": "binaries/old/JOE for MacOS X/joe-2.9.8/joe-2.9.8-MacOSX.pkg.tgz",
+    "size": 286075,
+    "modified": "2003-10-27T14:31:43Z",
+    "md5": "f989918705c3e06b324ca06f5f5e5f64",
+    "sha1": "2f240982ae38cd512de4ab9e4c81c2f09a9d809b",
+    "sha256": "89acea6e0a7ee11d37998cb15ad5de80fe213d844bea9b9d5cef29596e40bbc2"
+  },
+  {
+    "path": "binaries/old/JOE for MacOS X/joe-2.9.8/joe_Editor-v2.9.8.dmg.gz",
     "size": 310066,
     "modified": "2003-10-27T16:01:48Z",
     "md5": "0b229fc1e8a5252dcba59cdc5c2762e0",
@@ -40,7 +64,7 @@
     "sha256": "eb543cc01d809f0ff2340a7f05f7e2dafeb6dc7bfbfb7fe0eba8f304e17b8872"
   },
   {
-    "path": "JOE for MacOS X/joe-3.3/joe_Editor-v3.3-MacOSX.tgz",
+    "path": "binaries/old/JOE for MacOS X/joe-3.3/joe_Editor-v3.3-MacOSX.tgz",
     "size": 506940,
     "modified": "2005-05-31T18:22:12Z",
     "md5": "b599a74e9696338f653e051e0e241d11",
@@ -48,7 +72,7 @@
     "sha256": "715bc20d9e788c4bbebce72fab10450b125902e2e0abae66e243d0e0211b0adb"
   },
   {
-    "path": "JOE for Mandrake/joe-2.9.7/joe-2.9.7-1mdk.i686.rpm",
+    "path": "binaries/old/JOE for Mandrake/joe-2.9.7/joe-2.9.7-1mdk.i686.rpm",
     "size": 129426,
     "modified": "2001-11-13T09:37:50Z",
     "md5": "e8dc7f68ec68d7cb33414fe39f091670",
@@ -56,7 +80,7 @@
     "sha256": "ca5a41107cb067f8e9887f2996b96495367ae715a03cd98a8c15c0bc4d274ee4"
   },
   {
-    "path": "JOE for Redhat sources/JOE-2.9.7pre2/joe-2.9.7-pre2.src.rpm",
+    "path": "binaries/old/JOE for Redhat sources/JOE-2.9.7pre2/joe-2.9.7-pre2.src.rpm",
     "size": 259292,
     "modified": "2001-10-29T08:31:27Z",
     "md5": "1bca5c48dfc2f5e874978a7e1ebf5496",
@@ -64,7 +88,7 @@
     "sha256": "c963bad4c76b6d01fea21e041508e395885297c64fc8316cc81430dc9612b1e8"
   },
   {
-    "path": "JOE for Redhat sources/joe-2.9.6/joe-2.9.6-1.src.rpm",
+    "path": "binaries/old/JOE for Redhat sources/joe-2.9.6/joe-2.9.6-1.src.rpm",
     "size": 223563,
     "modified": "2001-04-26T12:14:10Z",
     "md5": "4f908964449afddcd30b661bd0cd972e",
@@ -72,7 +96,7 @@
     "sha256": "bf84dcf3df533d6ecf62a9938534feffdd75fcd45387bc313fc08e364f2d06e9"
   },
   {
-    "path": "JOE for Redhat sources/joe-2.9.7/joe-2.9.7-1.src.rpm",
+    "path": "binaries/old/JOE for Redhat sources/joe-2.9.7/joe-2.9.7-1.src.rpm",
     "size": 281436,
     "modified": "2001-11-09T00:42:29Z",
     "md5": "121c976a2ef0c7a98be338028b64039f",
@@ -80,7 +104,7 @@
     "sha256": "09042761da1b398d53f45b906936e1262c5ef287a12e7997ee3bb056ee92d92e"
   },
   {
-    "path": "JOE for Redhat sources/joe-2.9.7pre3/joe-2.9.7-pre3.src.rpm",
+    "path": "binaries/old/JOE for Redhat sources/joe-2.9.7pre3/joe-2.9.7-pre3.src.rpm",
     "size": 277826,
     "modified": "2001-10-29T10:23:09Z",
     "md5": "f3f47351174d5bc170f5a00983ee7bc1",
@@ -88,7 +112,7 @@
     "sha256": "4287ad7f607d05d6b064b56447830d182262df12da7f97f08f49b2b672b11a8f"
   },
   {
-    "path": "JOE for Redhat/joe-2.9.4/joe-2.9.4-1.i386.rpm",
+    "path": "binaries/old/JOE for Redhat/joe-2.9.4/joe-2.9.4-1.i386.rpm",
     "size": 134676,
     "modified": "2001-03-29T08:07:13Z",
     "md5": "c051dcaa8224ad257f19728de1ef43fe",
@@ -96,7 +120,15 @@
     "sha256": "4399d1611764d93dbbda5d1dc84f69fe7ff3717ec8208d45c72d91b791bd2fc2"
   },
   {
-    "path": "JOE for Redhat/joe-2.9.7/joe-2.9.7-1.i386.rpm",
+    "path": "binaries/old/JOE for Redhat/joe-2.9.6/joe-2.9.6-1.i386.rpm",
+    "size": 123763,
+    "modified": "2001-04-26T12:18:30Z",
+    "md5": "4086f61788feb6c5120a363f92c3af40",
+    "sha1": "b2d6863f3a5f98508d33846fcefc1586c4467d01",
+    "sha256": "6151a68b33928ab82ee2e4c5813685c0e4abd8960a3fde07305d5b353cc4aa2e"
+  },
+  {
+    "path": "binaries/old/JOE for Redhat/joe-2.9.7/joe-2.9.7-1.i386.rpm",
     "size": 122584,
     "modified": "2001-11-09T00:39:45Z",
     "md5": "ac6cdb9010125f08f6a8df5984216a5e",
@@ -104,7 +136,15 @@
     "sha256": "b5c6bfa91008f945c2d3b112f5d30e9b28bdb4fd029742d281a7cf13f68a01c7"
   },
   {
-    "path": "JOE for Slackware 8/joe-2.9.7/joe-2.9.7-i386-1.tgz",
+    "path": "binaries/old/JOE for Slackware 8/joe-2.9.6/joe-2.9.6-slack.tgz",
+    "size": 14934,
+    "modified": "2001-04-28T19:11:23Z",
+    "md5": "e79a8798d3d90e2959b17d2b6e934e4e",
+    "sha1": "f3dd577b0df48605547942f0ff9ceb92a67d4941",
+    "sha256": "e87dfbae02d61c1838c04e00862341f0fdc1a6aecd49ffeda343e827bd3be9ca"
+  },
+  {
+    "path": "binaries/old/JOE for Slackware 8/joe-2.9.7/joe-2.9.7-i386-1.tgz",
     "size": 134173,
     "modified": "2001-11-20T13:15:00Z",
     "md5": "2aba31839c103f329d7be0724df791c0",
@@ -112,351 +152,7 @@
     "sha256": "3527a9ccb8dbaaa72aa940a6616aacc6f7faad08ebb3a96a3686ad38361afdf2"
   },
   {
-    "path": "JOE for Windows/3.8/joewin-pdb-3.8.zip",
-    "size": 1253741,
-    "modified": "2015-03-22T16:13:04Z",
-    "md5": "441fd5d5a7cfb6368572641735bf2703",
-    "sha1": "a82b9cf23f5fd5d343d142d628aa655c6e30227f",
-    "sha256": "5b05038876aec62b687967b5949e154e1acbbecb1c65ba18dbc1f4bdb3493d88"
-  },
-  {
-    "path": "JOE for Windows/3.8/joewin-src-3.8.zip",
-    "size": 1480789,
-    "modified": "2015-03-22T16:13:04Z",
-    "md5": "c47afabbf255bc17424cb9142032d52d",
-    "sha1": "f8c6f0e0eabd100e58a02f538422c2791bd7b2e2",
-    "sha256": "8fe16b729c4b1191a345c4b58430b4185b16e45e001408ac981db33153026edd"
-  },
-  {
-    "path": "JOE for Windows/3.8/joewin.msi",
-    "size": 968792,
-    "modified": "2015-03-22T16:13:04Z",
-    "md5": "a689c54b3c48523cc43f136f75838b6c",
-    "sha1": "8f7c6c30ec10b96821b615b15753ff6a97d74c6c",
-    "sha256": "3482c10638e4f120b859a479388ff329f04a7f09c73686c7928ffb533dce7333"
-  },
-  {
-    "path": "JOE for Windows/4.1/joewin-4.1-pdb.zip",
-    "size": 5098182,
-    "modified": "2016-03-28T09:03:24Z",
-    "md5": "72d722471838f899d1703d75c241f84d",
-    "sha1": "0907a1aec6c6bf03844a020c79bf34f941287aac",
-    "sha256": "176418c11c0fe169d182d6367b05a9a4c336c3825ec864e7c9eea9591295e010"
-  },
-  {
-    "path": "JOE for Windows/4.1/joewin-4.1-src.zip",
-    "size": 1774965,
-    "modified": "2016-03-28T07:41:36Z",
-    "md5": "03cc2fefb4f0b9365206cf38966144d7",
-    "sha1": "2dc5f394356ac85ba1fdc64f8d3a93abb0006bae",
-    "sha256": "06910c95444cde5d8da07eb484a59bc18f0bda8dd270bdc47a8090be50a566e5"
-  },
-  {
-    "path": "JOE for Windows/4.1/joewin.msi",
-    "size": 1298432,
-    "modified": "2016-03-28T09:00:23Z",
-    "md5": "cb2550de93354392caac7b1760bfb4c6",
-    "sha1": "4d654dd61593c2cd41cc37897e934346c580e7a3",
-    "sha256": "ec39a336055816c2ef0cf3932de625f71c6865cbbbcdb57a81aeeecee03ae8ab"
-  },
-  {
-    "path": "JOE for Windows/4.1/standalone/cjoe.exe",
-    "size": 921088,
-    "modified": "2016-03-28T07:43:09Z",
-    "md5": "d8be44b844810cb05e0242be6449ebee",
-    "sha1": "2c3f7c839c062f19080754785e9d348474c58d21",
-    "sha256": "80dc2a4ea06002c5af7a79c1b44c95cb120ede92d8cf9da416fdeace4bdfa265"
-  },
-  {
-    "path": "JOE for Windows/4.1/standalone/jmacs.exe",
-    "size": 912384,
-    "modified": "2016-03-28T07:42:52Z",
-    "md5": "a626435e030fdc327d466ca28cdb197b",
-    "sha1": "39a673236214d66664168b4f77ad4322756ee766",
-    "sha256": "b188c46e147cc4ed8ba59752235c6328b6599400e3d630d62f5efd2a59206850"
-  },
-  {
-    "path": "JOE for Windows/4.1/standalone/joe.exe",
-    "size": 911360,
-    "modified": "2016-03-28T07:42:52Z",
-    "md5": "c7587bace4f11d1a5bb5bf8bcd7673d5",
-    "sha1": "753c52e938f4a57041c1e3ca4ef3734f9907fe0d",
-    "sha256": "0db66f2387323077ebe8bbca654d0e98af5fe92af5653a2796c78a965e6960d6"
-  },
-  {
-    "path": "JOE for Windows/4.1/standalone/jpico.exe",
-    "size": 908800,
-    "modified": "2016-03-28T07:42:53Z",
-    "md5": "ab6d4604fa0397f725e87dbc94796d6d",
-    "sha1": "51a8c99a647ec96c7a391708623ce1e3a77d6b8f",
-    "sha256": "6039f1f031c1af99bba6c23d0fe70ab4ffda1cc33807ae917bc6cb622f2e6316"
-  },
-  {
-    "path": "JOE for Windows/4.1/standalone/jstar.exe",
-    "size": 911360,
-    "modified": "2016-03-28T07:42:54Z",
-    "md5": "3dde41d48b7c38e03ad2ad0864c073a9",
-    "sha1": "5aef1c8826bffc9cf12e9f43d5753102412db88c",
-    "sha256": "4f8b473ab8eb1d22819e97b2baea54786ceffebf51f1ec6d557f52c066c24b37"
-  },
-  {
-    "path": "JOE for Windows/4.3/Standalone/cjoe.exe",
-    "size": 965120,
-    "modified": "2016-11-11T11:41:49Z",
-    "md5": "9f62ef8b2bab5c17d7c277129300cc7c",
-    "sha1": "ac4ebd55f04e5e94597818cd031e4f7227935f3f",
-    "sha256": "d6323924d9b08e89d6393eb44874a0e3f658a9388c20d1757443108758ef94ce"
-  },
-  {
-    "path": "JOE for Windows/4.3/Standalone/jmacs.exe",
-    "size": 956416,
-    "modified": "2016-11-11T11:41:24Z",
-    "md5": "30028afc81995f5eab48565b44293de8",
-    "sha1": "26ed9d43559e052794facb4ffbd0e21612f9d999",
-    "sha256": "b03d71adf84d34eb886a2eda34542fb3160c7a240e1ecc5e649cbfa53b6e5bba"
-  },
-  {
-    "path": "JOE for Windows/4.3/Standalone/joe.exe",
-    "size": 956416,
-    "modified": "2016-11-11T11:41:23Z",
-    "md5": "1690c62e2cccc88234b707c5d6be1c6c",
-    "sha1": "0fdf3fe20e6dc05343f77f08cb9ecc9b261d39be",
-    "sha256": "66a71e53e9e93f16897fc4a6a6fce7cbf673a91d9ea0c2f5191738fcf0631515"
-  },
-  {
-    "path": "JOE for Windows/4.3/Standalone/jpico.exe",
-    "size": 952320,
-    "modified": "2016-11-11T11:41:26Z",
-    "md5": "e517c0f5eeb53c180c2341853d76a64c",
-    "sha1": "402406f66b5bac1b4add6a1e547d7d97566d691d",
-    "sha256": "0b7f03a829294a072e7f7739f75f3ee3d3c4744946a2b17da613f59d7054d598"
-  },
-  {
-    "path": "JOE for Windows/4.3/Standalone/jstar.exe",
-    "size": 955392,
-    "modified": "2016-11-11T11:41:27Z",
-    "md5": "2fdbb6edbf6b264612f1f27856154b87",
-    "sha1": "e3f19fdd167a13b32ef0c74d3287ac9eb4fcd58e",
-    "sha256": "49243d7fc51a9d1fd36deaab5d90c1cdde87e7b6ef245c1584bd86311cdb0fae"
-  },
-  {
-    "path": "JOE for Windows/4.3/dbg/joewin-4.3-pdb.zip",
-    "size": 10427450,
-    "modified": "2016-11-11T11:50:13Z",
-    "md5": "b2b354db7248a17fed6682a37f19783c",
-    "sha1": "1dbf2498926e6de4c08b958be083d5a19d52b092",
-    "sha256": "0ebbd571b318661137fbbafa9ad625d34556fe85caf7aa8cf4647666bdb7d148"
-  },
-  {
-    "path": "JOE for Windows/4.3/joewin-4.3-src.zip",
-    "size": 1913285,
-    "modified": "2016-11-11T11:37:04Z",
-    "md5": "44cfab150fde4537fd95c5edf38de72a",
-    "sha1": "ce2ede58897581951519627b9cc38a6959b159b6",
-    "sha256": "682c9116f93fb65b0012895b14e9070396938d019948484d631eed103d377c82"
-  },
-  {
-    "path": "JOE for Windows/4.3/joewin.msi",
-    "size": 1437696,
-    "modified": "2016-11-11T11:41:45Z",
-    "md5": "74c055ddd53f5f7818d7da033c84c04b",
-    "sha1": "ffd9729256e9190714b8fea2a88cbba446df04c6",
-    "sha256": "b317062e5f1e651995ceb03f4e2813735b2bffc095fcff111672e9170ca65baa"
-  },
-  {
-    "path": "JOE for Windows/4.4/Standalone/cjoe.exe",
-    "size": 964096,
-    "modified": "2017-01-19T10:14:43Z",
-    "md5": "ca740eff118c703ab7655af7c47e00c6",
-    "sha1": "061899e33a9d9804e7df074b40ce9fe4ebafa36f",
-    "sha256": "24c7209260c569f1104ed307d0da0c014cb86db3c44499e98492f7310e2f3730"
-  },
-  {
-    "path": "JOE for Windows/4.4/Standalone/jmacs.exe",
-    "size": 955392,
-    "modified": "2017-01-19T10:14:47Z",
-    "md5": "63aacfbd9c6472477e1beaaf25df05d4",
-    "sha1": "6824a7e4fdbe0ff140330638e528eb7a285a5db4",
-    "sha256": "1cb0067f9b87900fb3b80405ef9b51de25a3292031c82aab165237faa292622a"
-  },
-  {
-    "path": "JOE for Windows/4.4/Standalone/joe.exe",
-    "size": 955392,
-    "modified": "2017-01-19T10:17:34Z",
-    "md5": "175e1463cefb607e33383442162f199a",
-    "sha1": "a2aff3e70dafeca80883778a368b198f16f97ddb",
-    "sha256": "722d908ce0045de187a1bde4b284ce79b24da2320e575946caf5e47b81568f99"
-  },
-  {
-    "path": "JOE for Windows/4.4/Standalone/jpico.exe",
-    "size": 951296,
-    "modified": "2017-01-19T10:14:55Z",
-    "md5": "764881d23d5603b68cd25e537916a475",
-    "sha1": "9c4f9fb970969dfcecda303133e1381d713f947e",
-    "sha256": "d8b471b8276a4aa0aa5f04c8c988d52b4d4908a145370a330c73fa7df6718a00"
-  },
-  {
-    "path": "JOE for Windows/4.4/Standalone/jstar.exe",
-    "size": 954368,
-    "modified": "2017-01-19T10:14:58Z",
-    "md5": "345d618329d5f9bae743d0b9096e9d38",
-    "sha1": "348d569d0cc386ad3be535176a58650c7c628384",
-    "sha256": "a0de4dc6e281af27675b81b73de09f0712e58f4a9c323f90007f3b9c1c644106"
-  },
-  {
-    "path": "JOE for Windows/4.4/dbg/joewin-4.4-pdb.zip",
-    "size": 10357154,
-    "modified": "2017-01-19T10:16:32Z",
-    "md5": "79769ca51332263f9a1f4e5daeba1fa2",
-    "sha1": "30cea128946e8aa37934b2cafabd47847dd6c165",
-    "sha256": "984ff49002b024c50d24b947d9a1950ab71f02a16a2a90a5dd591e54db0e5c1e"
-  },
-  {
-    "path": "JOE for Windows/4.4/joewin-4.4-src.zip",
-    "size": 1899470,
-    "modified": "2017-01-19T10:13:42Z",
-    "md5": "5b2c127962f30261b4d488e9bf4af6d7",
-    "sha1": "dde6801ad9116ac8b2adb2145fd37247d4c95f5b",
-    "sha256": "f08f566a633d78822bbc8b99fa5f7cb7e95ba007fa692454021fca6528205544"
-  },
-  {
-    "path": "JOE for Windows/4.4/joewin.msi",
-    "size": 1449984,
-    "modified": "2017-01-19T10:14:24Z",
-    "md5": "7ac6b4c3a6109d8ea94ccb863b3c1b16",
-    "sha1": "315569a9ee21258ca63a38ae1643297167356a13",
-    "sha256": "f6e921e392fb143892ec3af983918907fef9dec66a31ccd70ce1688153c95a46"
-  },
-  {
-    "path": "JOE for Windows/4.5/Standalone/cjoe.exe",
-    "size": 1026048,
-    "modified": "2017-09-24T21:02:14Z",
-    "md5": "8833b87f873cd9c46181613c5295e618",
-    "sha1": "88440134c220607db0877644383cb5db81ace1bc",
-    "sha256": "47a83025acfcef91bfe4e934d78d3d0c1627fc73a3c1034a5e06987ad2440637"
-  },
-  {
-    "path": "JOE for Windows/4.5/Standalone/jmacs.exe",
-    "size": 1017344,
-    "modified": "2017-09-24T21:02:19Z",
-    "md5": "97741db6d7750174f90b32174e32b7fa",
-    "sha1": "18abfd985d348d17198ae41d232a9ccac4062bad",
-    "sha256": "84810deccbb1138eec0b50039991e63cd0ac0ff591d67ef19eed30aee49ea82e"
-  },
-  {
-    "path": "JOE for Windows/4.5/Standalone/joe.exe",
-    "size": 1017344,
-    "modified": "2017-09-24T21:02:40Z",
-    "md5": "92ea3bd9b84c765e58b6059988b6b099",
-    "sha1": "e25ab47c67d508204cd44b6c816e421f5ef83a6d",
-    "sha256": "001161a2bf67908aef1d169915f93b8c602d3856e4623b9241484ef6ecc93f3c"
-  },
-  {
-    "path": "JOE for Windows/4.5/Standalone/jpico.exe",
-    "size": 1013248,
-    "modified": "2017-09-24T21:02:28Z",
-    "md5": "74d6b1a47150af3102e99e7f979a4b47",
-    "sha1": "7753e72e21b4522436b1f489cb1bf5496d81a63a",
-    "sha256": "bb4b5f683242f6341c875564abbd5f47a4ed4e687cc50add98b23170cbdb2ea2"
-  },
-  {
-    "path": "JOE for Windows/4.5/Standalone/jstar.exe",
-    "size": 1016320,
-    "modified": "2017-09-24T21:02:34Z",
-    "md5": "2b37d4841d4ad29903f915a4e5f6e723",
-    "sha1": "856ab4e445b4a6fbc44a6ff531db81b099ee5e5e",
-    "sha256": "73e158958209f1187719350794b84bf2236e5e060ecfe99e03abb323dede771c"
-  },
-  {
-    "path": "JOE for Windows/4.5/dbg/joewin-4.5-pdb.zip",
-    "size": 11499538,
-    "modified": "2017-09-24T21:01:50Z",
-    "md5": "04cb5814fb1885cc3cbd75706b2c657b",
-    "sha1": "c0099ba81e8b5167f0e2d417f955fa7021fa72eb",
-    "sha256": "d71049cf7173fd1d96c397daa6c3435cf79e5433bacca9174835794cf7c67b5f"
-  },
-  {
-    "path": "JOE for Windows/4.5/joewin-4.5-src.zip",
-    "size": 1718882,
-    "modified": "2017-09-24T20:59:58Z",
-    "md5": "b9a1f758e3e770fcd0f7085a320cfc84",
-    "sha1": "7ee47db9315acff30adeeae14fb8cc5f263e7c90",
-    "sha256": "a9c2edc0d78ad8b3b4a60daab7c25fca170ebd7f4395cc2215ee057f20e40df4"
-  },
-  {
-    "path": "JOE for Windows/4.5/joewin-4.5.msi",
-    "size": 1478656,
-    "modified": "2017-09-24T21:00:46Z",
-    "md5": "f0db0baa9d6955370d0e2590a2a1741d",
-    "sha1": "e09a2f15307c71f3710d10b8fe604891c9a3c02d",
-    "sha256": "786f333182d378b4fe819e752862cab154bbab0ff89ea9a3e0ab4b8f7f464580"
-  },
-  {
-    "path": "JOE for Windows/4.6/Standalone/cjoe.exe",
-    "size": 1035264,
-    "modified": "2018-05-15T06:05:39Z",
-    "md5": "47adf2526483ba181f1d645ed17a2f96",
-    "sha1": "0c4caad612d91595d8dd0dec4d1dcc22037069ae",
-    "sha256": "ca778874ca06e7afda23d726b17a7ee13de76777b754448692226d96458b255f"
-  },
-  {
-    "path": "JOE for Windows/4.6/Standalone/jmacs.exe",
-    "size": 1026560,
-    "modified": "2018-05-15T06:05:43Z",
-    "md5": "64ccba9587c9187f4b60e1177aff627b",
-    "sha1": "17dccb4116bce57238dd46b17358d2d160b98a4e",
-    "sha256": "ade5151d7e407a98ff80b050c244d8a826bb0c908a06d50e71183905e81461d2"
-  },
-  {
-    "path": "JOE for Windows/4.6/Standalone/joe.exe",
-    "size": 1027072,
-    "modified": "2018-05-15T06:05:54Z",
-    "md5": "9f75889345345139c3f521b7e01ba5b2",
-    "sha1": "b04755726e90aa42f7fcaf9256d4d151effc3c24",
-    "sha256": "fe97f3cc074008644d5af75cd776b5b67d1c627093b5e8a3c329aa68790682fd"
-  },
-  {
-    "path": "JOE for Windows/4.6/Standalone/jpico.exe",
-    "size": 1022976,
-    "modified": "2018-05-15T06:05:49Z",
-    "md5": "fa963fa50f7925894255705d7a572fe2",
-    "sha1": "292dbb5f44128679386fc275ea4e0057d53284b7",
-    "sha256": "ca5bd93a35bf0325cc55309ecc0e5855e633b9417d597e162db3a1f6733462a5"
-  },
-  {
-    "path": "JOE for Windows/4.6/Standalone/jstar.exe",
-    "size": 1025536,
-    "modified": "2018-05-15T06:05:52Z",
-    "md5": "a5326c970a33670329c536e2de610ca3",
-    "sha1": "0efa61dccbf3d6541e3977aac9e7443228a54f11",
-    "sha256": "07ed95722746890ef18266ac820cd32dec7f168f26c9a779918445d62ec71cbc"
-  },
-  {
-    "path": "JOE for Windows/4.6/dbg/joewin-4.6-pdb.zip",
-    "size": 9687642,
-    "modified": "2018-05-15T06:05:12Z",
-    "md5": "fb109b895840db64e67f2f41319d1c36",
-    "sha1": "0f19b457d16c80e9edb08f338cf2d3424a65ac05",
-    "sha256": "ae22624ecbf014f16f357b5b08b9f98931df42f4946aa7a819d428a75ce796b6"
-  },
-  {
-    "path": "JOE for Windows/4.6/joewin-4.6-src.zip",
-    "size": 2352098,
-    "modified": "2018-05-15T06:06:23Z",
-    "md5": "ed4b42ed883dbebf9b1b76cd9c42fea0",
-    "sha1": "68f73114f2efdf5fb357fc97c07a156fe67071c7",
-    "sha256": "8ef020989a22b3725aefa9925ab3887d070342c1dc7a9118dec6332b6ff6059a"
-  },
-  {
-    "path": "JOE for Windows/4.6/joewin-4.6.msi",
-    "size": 1482752,
-    "modified": "2018-05-15T06:06:26Z",
-    "md5": "583f36d053aa37f4fdc4adb14c5eea97",
-    "sha1": "e06e20a5aacd367fc53ce7b734e1ad1714d619f9",
-    "sha256": "637abcb142fa14ba7e0233c626fd68e91ca2eaf2f7045bdd704f50a5ef1c9f7a"
-  },
-  {
-    "path": "JOE for Windows/README.md",
+    "path": "binaries/windows/README.md",
     "size": 1554,
     "modified": "2016-03-28T08:16:00Z",
     "md5": "3af37af63ccba83ee26da8f7187094f1",
@@ -465,7 +161,391 @@
     "text": "\r\n# JOE for Windows\r\n\r\nJOE for Windows is a native port of Joe's Own Editor.  Unlike the Cygwin\nversion, it is written (more-or-less) directly against the Windows API and\ndoes not need a large, external compatibility layer.  It is compiled with\nthe standard Microsoft compiler and has no external dependencies.  Changes\nwere made to better integrate JOE into a Windows environment, such as a\nmore Windows-friendly file layout and mouse support.  Other additions include\ndrag-and-drop, clipboard integration and color schemes.\n\r\n# What file should I download?\r\n\r\n__joewin.msi__\r\n\r\nYou probably want this one.  It is a Windows installer file with everything\r\nincluded.\r\n\r\n__joewin-x.y-src.zip__\r\n\r\nIf you'd like to build JOE for Windows yourself, or just poke around the\r\nsource code, this is the file you want.\r\n\r\n__joewin-x.y-pdb.zip__\r\n\r\nYou probably don't want this one unless you're trying to debug a crash\r\nagainst the release bits.  It contains the *program databases* (PDBs) for\r\neach module included in the release.\r\n\r\n__standalone\\\\joe.exe__\r\n\r\nThe __standalone__ directory contains executables for each editor\r\npersonality that require no external dependencies.  Configuration files,\r\nsyntax recognizers, and the kitchen sink are embedded into the EXE so you\r\ndon't need to park 100-plus files anywhere.  ZIP files?  Please, who has time\r\nfor that!\r\n\r\n(The downside is that they are more difficult to customize, but *not*\r\nimpossible -- see the\r\n[documentation](https://sourceforge.net/p/joe-editor/mercurial/ci/windows/tree/docs/windows.md)!)\r\n"
   },
   {
-    "path": "JOE sources/2.9.1/joe-2.9.1.tgz",
+    "path": "binaries/windows/joe-3.8/joewin-pdb-3.8.zip",
+    "size": 1253741,
+    "modified": "2015-03-22T16:13:04Z",
+    "md5": "441fd5d5a7cfb6368572641735bf2703",
+    "sha1": "a82b9cf23f5fd5d343d142d628aa655c6e30227f",
+    "sha256": "5b05038876aec62b687967b5949e154e1acbbecb1c65ba18dbc1f4bdb3493d88"
+  },
+  {
+    "path": "binaries/windows/joe-3.8/joewin-src-3.8.zip",
+    "size": 1480789,
+    "modified": "2015-03-22T16:13:04Z",
+    "md5": "c47afabbf255bc17424cb9142032d52d",
+    "sha1": "f8c6f0e0eabd100e58a02f538422c2791bd7b2e2",
+    "sha256": "8fe16b729c4b1191a345c4b58430b4185b16e45e001408ac981db33153026edd"
+  },
+  {
+    "path": "binaries/windows/joe-3.8/joewin.msi",
+    "size": 968792,
+    "modified": "2015-03-22T16:13:04Z",
+    "md5": "a689c54b3c48523cc43f136f75838b6c",
+    "sha1": "8f7c6c30ec10b96821b615b15753ff6a97d74c6c",
+    "sha256": "3482c10638e4f120b859a479388ff329f04a7f09c73686c7928ffb533dce7333"
+  },
+  {
+    "path": "binaries/windows/joe-4.1/joewin-4.1-pdb.zip",
+    "size": 5098182,
+    "modified": "2016-03-28T09:03:24Z",
+    "md5": "72d722471838f899d1703d75c241f84d",
+    "sha1": "0907a1aec6c6bf03844a020c79bf34f941287aac",
+    "sha256": "176418c11c0fe169d182d6367b05a9a4c336c3825ec864e7c9eea9591295e010"
+  },
+  {
+    "path": "binaries/windows/joe-4.1/joewin-4.1-src.zip",
+    "size": 1774965,
+    "modified": "2016-03-28T07:41:36Z",
+    "md5": "03cc2fefb4f0b9365206cf38966144d7",
+    "sha1": "2dc5f394356ac85ba1fdc64f8d3a93abb0006bae",
+    "sha256": "06910c95444cde5d8da07eb484a59bc18f0bda8dd270bdc47a8090be50a566e5"
+  },
+  {
+    "path": "binaries/windows/joe-4.1/joewin.msi",
+    "size": 1298432,
+    "modified": "2016-03-28T09:00:23Z",
+    "md5": "cb2550de93354392caac7b1760bfb4c6",
+    "sha1": "4d654dd61593c2cd41cc37897e934346c580e7a3",
+    "sha256": "ec39a336055816c2ef0cf3932de625f71c6865cbbbcdb57a81aeeecee03ae8ab"
+  },
+  {
+    "path": "binaries/windows/joe-4.1/standalone/cjoe.exe",
+    "size": 921088,
+    "modified": "2016-03-28T07:43:09Z",
+    "md5": "d8be44b844810cb05e0242be6449ebee",
+    "sha1": "2c3f7c839c062f19080754785e9d348474c58d21",
+    "sha256": "80dc2a4ea06002c5af7a79c1b44c95cb120ede92d8cf9da416fdeace4bdfa265"
+  },
+  {
+    "path": "binaries/windows/joe-4.1/standalone/jmacs.exe",
+    "size": 912384,
+    "modified": "2016-03-28T07:42:52Z",
+    "md5": "a626435e030fdc327d466ca28cdb197b",
+    "sha1": "39a673236214d66664168b4f77ad4322756ee766",
+    "sha256": "b188c46e147cc4ed8ba59752235c6328b6599400e3d630d62f5efd2a59206850"
+  },
+  {
+    "path": "binaries/windows/joe-4.1/standalone/joe.exe",
+    "size": 911360,
+    "modified": "2016-03-28T07:42:52Z",
+    "md5": "c7587bace4f11d1a5bb5bf8bcd7673d5",
+    "sha1": "753c52e938f4a57041c1e3ca4ef3734f9907fe0d",
+    "sha256": "0db66f2387323077ebe8bbca654d0e98af5fe92af5653a2796c78a965e6960d6"
+  },
+  {
+    "path": "binaries/windows/joe-4.1/standalone/jpico.exe",
+    "size": 908800,
+    "modified": "2016-03-28T07:42:53Z",
+    "md5": "ab6d4604fa0397f725e87dbc94796d6d",
+    "sha1": "51a8c99a647ec96c7a391708623ce1e3a77d6b8f",
+    "sha256": "6039f1f031c1af99bba6c23d0fe70ab4ffda1cc33807ae917bc6cb622f2e6316"
+  },
+  {
+    "path": "binaries/windows/joe-4.1/standalone/jstar.exe",
+    "size": 911360,
+    "modified": "2016-03-28T07:42:54Z",
+    "md5": "3dde41d48b7c38e03ad2ad0864c073a9",
+    "sha1": "5aef1c8826bffc9cf12e9f43d5753102412db88c",
+    "sha256": "4f8b473ab8eb1d22819e97b2baea54786ceffebf51f1ec6d557f52c066c24b37"
+  },
+  {
+    "path": "binaries/windows/joe-4.3/Standalone/cjoe.exe",
+    "size": 965120,
+    "modified": "2016-11-11T11:41:49Z",
+    "md5": "9f62ef8b2bab5c17d7c277129300cc7c",
+    "sha1": "ac4ebd55f04e5e94597818cd031e4f7227935f3f",
+    "sha256": "d6323924d9b08e89d6393eb44874a0e3f658a9388c20d1757443108758ef94ce"
+  },
+  {
+    "path": "binaries/windows/joe-4.3/Standalone/jmacs.exe",
+    "size": 956416,
+    "modified": "2016-11-11T11:41:24Z",
+    "md5": "30028afc81995f5eab48565b44293de8",
+    "sha1": "26ed9d43559e052794facb4ffbd0e21612f9d999",
+    "sha256": "b03d71adf84d34eb886a2eda34542fb3160c7a240e1ecc5e649cbfa53b6e5bba"
+  },
+  {
+    "path": "binaries/windows/joe-4.3/Standalone/joe.exe",
+    "size": 956416,
+    "modified": "2016-11-11T11:41:23Z",
+    "md5": "1690c62e2cccc88234b707c5d6be1c6c",
+    "sha1": "0fdf3fe20e6dc05343f77f08cb9ecc9b261d39be",
+    "sha256": "66a71e53e9e93f16897fc4a6a6fce7cbf673a91d9ea0c2f5191738fcf0631515"
+  },
+  {
+    "path": "binaries/windows/joe-4.3/Standalone/jpico.exe",
+    "size": 952320,
+    "modified": "2016-11-11T11:41:26Z",
+    "md5": "e517c0f5eeb53c180c2341853d76a64c",
+    "sha1": "402406f66b5bac1b4add6a1e547d7d97566d691d",
+    "sha256": "0b7f03a829294a072e7f7739f75f3ee3d3c4744946a2b17da613f59d7054d598"
+  },
+  {
+    "path": "binaries/windows/joe-4.3/Standalone/jstar.exe",
+    "size": 955392,
+    "modified": "2016-11-11T11:41:27Z",
+    "md5": "2fdbb6edbf6b264612f1f27856154b87",
+    "sha1": "e3f19fdd167a13b32ef0c74d3287ac9eb4fcd58e",
+    "sha256": "49243d7fc51a9d1fd36deaab5d90c1cdde87e7b6ef245c1584bd86311cdb0fae"
+  },
+  {
+    "path": "binaries/windows/joe-4.3/dbg/joewin-4.3-pdb.zip",
+    "size": 10427450,
+    "modified": "2016-11-11T11:50:13Z",
+    "md5": "b2b354db7248a17fed6682a37f19783c",
+    "sha1": "1dbf2498926e6de4c08b958be083d5a19d52b092",
+    "sha256": "0ebbd571b318661137fbbafa9ad625d34556fe85caf7aa8cf4647666bdb7d148"
+  },
+  {
+    "path": "binaries/windows/joe-4.3/joewin-4.3-src.zip",
+    "size": 1913285,
+    "modified": "2016-11-11T11:37:04Z",
+    "md5": "44cfab150fde4537fd95c5edf38de72a",
+    "sha1": "ce2ede58897581951519627b9cc38a6959b159b6",
+    "sha256": "682c9116f93fb65b0012895b14e9070396938d019948484d631eed103d377c82"
+  },
+  {
+    "path": "binaries/windows/joe-4.3/joewin.msi",
+    "size": 1437696,
+    "modified": "2016-11-11T11:41:45Z",
+    "md5": "74c055ddd53f5f7818d7da033c84c04b",
+    "sha1": "ffd9729256e9190714b8fea2a88cbba446df04c6",
+    "sha256": "b317062e5f1e651995ceb03f4e2813735b2bffc095fcff111672e9170ca65baa"
+  },
+  {
+    "path": "binaries/windows/joe-4.4/Standalone/cjoe.exe",
+    "size": 964096,
+    "modified": "2017-01-19T10:14:43Z",
+    "md5": "ca740eff118c703ab7655af7c47e00c6",
+    "sha1": "061899e33a9d9804e7df074b40ce9fe4ebafa36f",
+    "sha256": "24c7209260c569f1104ed307d0da0c014cb86db3c44499e98492f7310e2f3730"
+  },
+  {
+    "path": "binaries/windows/joe-4.4/Standalone/jmacs.exe",
+    "size": 955392,
+    "modified": "2017-01-19T10:14:47Z",
+    "md5": "63aacfbd9c6472477e1beaaf25df05d4",
+    "sha1": "6824a7e4fdbe0ff140330638e528eb7a285a5db4",
+    "sha256": "1cb0067f9b87900fb3b80405ef9b51de25a3292031c82aab165237faa292622a"
+  },
+  {
+    "path": "binaries/windows/joe-4.4/Standalone/joe.exe",
+    "size": 955392,
+    "modified": "2017-01-19T10:17:34Z",
+    "md5": "175e1463cefb607e33383442162f199a",
+    "sha1": "a2aff3e70dafeca80883778a368b198f16f97ddb",
+    "sha256": "722d908ce0045de187a1bde4b284ce79b24da2320e575946caf5e47b81568f99"
+  },
+  {
+    "path": "binaries/windows/joe-4.4/Standalone/jpico.exe",
+    "size": 951296,
+    "modified": "2017-01-19T10:14:55Z",
+    "md5": "764881d23d5603b68cd25e537916a475",
+    "sha1": "9c4f9fb970969dfcecda303133e1381d713f947e",
+    "sha256": "d8b471b8276a4aa0aa5f04c8c988d52b4d4908a145370a330c73fa7df6718a00"
+  },
+  {
+    "path": "binaries/windows/joe-4.4/Standalone/jstar.exe",
+    "size": 954368,
+    "modified": "2017-01-19T10:14:58Z",
+    "md5": "345d618329d5f9bae743d0b9096e9d38",
+    "sha1": "348d569d0cc386ad3be535176a58650c7c628384",
+    "sha256": "a0de4dc6e281af27675b81b73de09f0712e58f4a9c323f90007f3b9c1c644106"
+  },
+  {
+    "path": "binaries/windows/joe-4.4/dbg/joewin-4.4-pdb.zip",
+    "size": 10357154,
+    "modified": "2017-01-19T10:16:32Z",
+    "md5": "79769ca51332263f9a1f4e5daeba1fa2",
+    "sha1": "30cea128946e8aa37934b2cafabd47847dd6c165",
+    "sha256": "984ff49002b024c50d24b947d9a1950ab71f02a16a2a90a5dd591e54db0e5c1e"
+  },
+  {
+    "path": "binaries/windows/joe-4.4/joewin-4.4-src.zip",
+    "size": 1899470,
+    "modified": "2017-01-19T10:13:42Z",
+    "md5": "5b2c127962f30261b4d488e9bf4af6d7",
+    "sha1": "dde6801ad9116ac8b2adb2145fd37247d4c95f5b",
+    "sha256": "f08f566a633d78822bbc8b99fa5f7cb7e95ba007fa692454021fca6528205544"
+  },
+  {
+    "path": "binaries/windows/joe-4.4/joewin.msi",
+    "size": 1449984,
+    "modified": "2017-01-19T10:14:24Z",
+    "md5": "7ac6b4c3a6109d8ea94ccb863b3c1b16",
+    "sha1": "315569a9ee21258ca63a38ae1643297167356a13",
+    "sha256": "f6e921e392fb143892ec3af983918907fef9dec66a31ccd70ce1688153c95a46"
+  },
+  {
+    "path": "binaries/windows/joe-4.5/Standalone/cjoe.exe",
+    "size": 1026048,
+    "modified": "2017-09-24T21:02:14Z",
+    "md5": "8833b87f873cd9c46181613c5295e618",
+    "sha1": "88440134c220607db0877644383cb5db81ace1bc",
+    "sha256": "47a83025acfcef91bfe4e934d78d3d0c1627fc73a3c1034a5e06987ad2440637"
+  },
+  {
+    "path": "binaries/windows/joe-4.5/Standalone/jmacs.exe",
+    "size": 1017344,
+    "modified": "2017-09-24T21:02:19Z",
+    "md5": "97741db6d7750174f90b32174e32b7fa",
+    "sha1": "18abfd985d348d17198ae41d232a9ccac4062bad",
+    "sha256": "84810deccbb1138eec0b50039991e63cd0ac0ff591d67ef19eed30aee49ea82e"
+  },
+  {
+    "path": "binaries/windows/joe-4.5/Standalone/joe.exe",
+    "size": 1017344,
+    "modified": "2017-09-24T21:02:40Z",
+    "md5": "92ea3bd9b84c765e58b6059988b6b099",
+    "sha1": "e25ab47c67d508204cd44b6c816e421f5ef83a6d",
+    "sha256": "001161a2bf67908aef1d169915f93b8c602d3856e4623b9241484ef6ecc93f3c"
+  },
+  {
+    "path": "binaries/windows/joe-4.5/Standalone/jpico.exe",
+    "size": 1013248,
+    "modified": "2017-09-24T21:02:28Z",
+    "md5": "74d6b1a47150af3102e99e7f979a4b47",
+    "sha1": "7753e72e21b4522436b1f489cb1bf5496d81a63a",
+    "sha256": "bb4b5f683242f6341c875564abbd5f47a4ed4e687cc50add98b23170cbdb2ea2"
+  },
+  {
+    "path": "binaries/windows/joe-4.5/Standalone/jstar.exe",
+    "size": 1016320,
+    "modified": "2017-09-24T21:02:34Z",
+    "md5": "2b37d4841d4ad29903f915a4e5f6e723",
+    "sha1": "856ab4e445b4a6fbc44a6ff531db81b099ee5e5e",
+    "sha256": "73e158958209f1187719350794b84bf2236e5e060ecfe99e03abb323dede771c"
+  },
+  {
+    "path": "binaries/windows/joe-4.5/dbg/joewin-4.5-pdb.zip",
+    "size": 11499538,
+    "modified": "2017-09-24T21:01:50Z",
+    "md5": "04cb5814fb1885cc3cbd75706b2c657b",
+    "sha1": "c0099ba81e8b5167f0e2d417f955fa7021fa72eb",
+    "sha256": "d71049cf7173fd1d96c397daa6c3435cf79e5433bacca9174835794cf7c67b5f"
+  },
+  {
+    "path": "binaries/windows/joe-4.5/joewin-4.5-src.zip",
+    "size": 1718882,
+    "modified": "2017-09-24T20:59:58Z",
+    "md5": "b9a1f758e3e770fcd0f7085a320cfc84",
+    "sha1": "7ee47db9315acff30adeeae14fb8cc5f263e7c90",
+    "sha256": "a9c2edc0d78ad8b3b4a60daab7c25fca170ebd7f4395cc2215ee057f20e40df4"
+  },
+  {
+    "path": "binaries/windows/joe-4.5/joewin-4.5.msi",
+    "size": 1478656,
+    "modified": "2017-09-24T21:00:46Z",
+    "md5": "f0db0baa9d6955370d0e2590a2a1741d",
+    "sha1": "e09a2f15307c71f3710d10b8fe604891c9a3c02d",
+    "sha256": "786f333182d378b4fe819e752862cab154bbab0ff89ea9a3e0ab4b8f7f464580"
+  },
+  {
+    "path": "binaries/windows/joe-4.6/Standalone/cjoe.exe",
+    "size": 1035264,
+    "modified": "2018-05-15T06:05:39Z",
+    "md5": "47adf2526483ba181f1d645ed17a2f96",
+    "sha1": "0c4caad612d91595d8dd0dec4d1dcc22037069ae",
+    "sha256": "ca778874ca06e7afda23d726b17a7ee13de76777b754448692226d96458b255f"
+  },
+  {
+    "path": "binaries/windows/joe-4.6/Standalone/jmacs.exe",
+    "size": 1026560,
+    "modified": "2018-05-15T06:05:43Z",
+    "md5": "64ccba9587c9187f4b60e1177aff627b",
+    "sha1": "17dccb4116bce57238dd46b17358d2d160b98a4e",
+    "sha256": "ade5151d7e407a98ff80b050c244d8a826bb0c908a06d50e71183905e81461d2"
+  },
+  {
+    "path": "binaries/windows/joe-4.6/Standalone/joe.exe",
+    "size": 1027072,
+    "modified": "2018-05-15T06:05:54Z",
+    "md5": "9f75889345345139c3f521b7e01ba5b2",
+    "sha1": "b04755726e90aa42f7fcaf9256d4d151effc3c24",
+    "sha256": "fe97f3cc074008644d5af75cd776b5b67d1c627093b5e8a3c329aa68790682fd"
+  },
+  {
+    "path": "binaries/windows/joe-4.6/Standalone/jpico.exe",
+    "size": 1022976,
+    "modified": "2018-05-15T06:05:49Z",
+    "md5": "fa963fa50f7925894255705d7a572fe2",
+    "sha1": "292dbb5f44128679386fc275ea4e0057d53284b7",
+    "sha256": "ca5bd93a35bf0325cc55309ecc0e5855e633b9417d597e162db3a1f6733462a5"
+  },
+  {
+    "path": "binaries/windows/joe-4.6/Standalone/jstar.exe",
+    "size": 1025536,
+    "modified": "2018-05-15T06:05:52Z",
+    "md5": "a5326c970a33670329c536e2de610ca3",
+    "sha1": "0efa61dccbf3d6541e3977aac9e7443228a54f11",
+    "sha256": "07ed95722746890ef18266ac820cd32dec7f168f26c9a779918445d62ec71cbc"
+  },
+  {
+    "path": "binaries/windows/joe-4.6/dbg/joewin-4.6-pdb.zip",
+    "size": 9687642,
+    "modified": "2018-05-15T06:05:12Z",
+    "md5": "fb109b895840db64e67f2f41319d1c36",
+    "sha1": "0f19b457d16c80e9edb08f338cf2d3424a65ac05",
+    "sha256": "ae22624ecbf014f16f357b5b08b9f98931df42f4946aa7a819d428a75ce796b6"
+  },
+  {
+    "path": "binaries/windows/joe-4.6/joewin-4.6-src.zip",
+    "size": 2352098,
+    "modified": "2018-05-15T06:06:23Z",
+    "md5": "ed4b42ed883dbebf9b1b76cd9c42fea0",
+    "sha1": "68f73114f2efdf5fb357fc97c07a156fe67071c7",
+    "sha256": "8ef020989a22b3725aefa9925ab3887d070342c1dc7a9118dec6332b6ff6059a"
+  },
+  {
+    "path": "binaries/windows/joe-4.6/joewin-4.6.msi",
+    "size": 1482752,
+    "modified": "2018-05-15T06:06:26Z",
+    "md5": "583f36d053aa37f4fdc4adb14c5eea97",
+    "sha1": "e06e20a5aacd367fc53ce7b734e1ad1714d619f9",
+    "sha256": "637abcb142fa14ba7e0233c626fd68e91ca2eaf2f7045bdd704f50a5ef1c9f7a"
+  },
+  {
+    "path": "misc",
+    "size": 0,
+    "modified": "2026-06-11T09:19:08Z",
+    "md5": "d41d8cd98f00b204e9800998ecf8427e",
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "misc/Historic/joehist-1.tar.bz2",
+    "size": 453971,
+    "modified": "2006-06-06T02:33:09Z",
+    "md5": "f40072a57c907a7a640a9058f4c02bc0",
+    "sha1": "bde6508e6076a2f9a6cc969ef27d3f2d3ec2ab58",
+    "sha256": "2ae59a0f8aac7f25cac4bd86550950dd6ffe56ae7418ab91e33c5a5daf79edc8"
+  },
+  {
+    "path": "misc/old/JOE additional macros/HTML macros 1.0/joem-html-1.0.tar.gz",
+    "size": 1853,
+    "modified": "2004-03-17T21:07:03Z",
+    "md5": "37ce6e9ab613501e72c7fdc54a79609e",
+    "sha1": "306ca6e163bf62a51ebf9f82788797adeb2a5379",
+    "sha256": "ac63f1a59d0203e7274c6e89ea0950ecfefb679cb291c7c821861f66805c0278"
+  },
+  {
+    "path": "sources",
+    "size": 0,
+    "modified": "2026-06-11T09:19:09Z",
+    "md5": "d41d8cd98f00b204e9800998ecf8427e",
+    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "sources/joe-2.8/joe2.8.tar.gz",
+    "size": 191874,
+    "modified": "2026-06-10T22:42:20Z",
+    "md5": "39831956dfff89eeb2758aa564103416",
+    "sha1": "b8c95f0ca38bd06f70c4b4a9be71156c22798bf5",
+    "sha256": "17a96ab864be4c8da8f4d8e548d6bf40764d622b060f3af140ed6a4661e03181"
+  },
+  {
+    "path": "sources/joe-2.9.1/joe-2.9.1.tgz",
     "size": 216264,
     "modified": "2001-03-23T14:21:01Z",
     "md5": "af9c7038296f0b10d2b0da244dec6dff",
@@ -473,15 +553,7 @@
     "sha256": "c7cf2bbc5166f4139248ef45a0c4178e326208602d034dc1e1b0509dfcd4ca51"
   },
   {
-    "path": "JOE sources/2.9/joe-2.9.tgz",
-    "size": 199269,
-    "modified": "2001-03-23T14:21:05Z",
-    "md5": "87101de9d3ef83f6f3e8e51d9ffc8881",
-    "sha1": "38668aa4f400c1c7da00d207895de7bebf30ed54",
-    "sha256": "cba1bd027e55a8a6598c33546a9dec697cc893654c6a2f756008e9ad51fead57"
-  },
-  {
-    "path": "JOE sources/joe-2.9.2/joe-2.9.2.tgz",
+    "path": "sources/joe-2.9.2/joe-2.9.2.tgz",
     "size": 176586,
     "modified": "2001-03-26T11:38:40Z",
     "md5": "39d09d09da57082ef35b9e1ea62cc5b9",
@@ -489,7 +561,7 @@
     "sha256": "180df8505491ea91006d22e3af82c298d4307fe73504e107ad13d331c8964154"
   },
   {
-    "path": "JOE sources/joe-2.9.4/joe-2.9.4.tgz",
+    "path": "sources/joe-2.9.4/joe-2.9.4.tgz",
     "size": 194343,
     "modified": "2001-03-27T16:35:23Z",
     "md5": "527ba6ec6c22938755a627d69ff45218",
@@ -497,7 +569,7 @@
     "sha256": "f24aac80aaecbf69857910494881ffbb340c7d1b6af56b92024d72b36d2b7edd"
   },
   {
-    "path": "JOE sources/joe-2.9.5/joe-2.9.5.tgz",
+    "path": "sources/joe-2.9.5/joe-2.9.5.tgz",
     "size": 209361,
     "modified": "2001-03-29T08:00:41Z",
     "md5": "bc888bd53586bb54c2e46983bc9a4c97",
@@ -505,231 +577,7 @@
     "sha256": "3a20f4e95e09f7317f1227d227c28fba68b946c36fc150b475d7ec4f8f3788ec"
   },
   {
-    "path": "JOE sources/joe-2.9.6/joe-2.9.6.tgz",
-    "size": 214068,
-    "modified": "2001-04-19T16:06:04Z",
-    "md5": "304084bd8e32ec3a4ac2d90bbfef19b3",
-    "sha1": "127079e9ef4c726c805d11a5829b3773a02fa90d",
-    "sha256": "25bc27fbdb2f0e775dbe831d5d466aa363f35888fa342319b2d2716b838c2151"
-  },
-  {
-    "path": "JOE sources/joe-2.9.7-pre0/joe-2.9.7-pre0.tgz",
-    "size": 211760,
-    "modified": "2001-07-03T19:26:16Z",
-    "md5": "40851a16c847db0e3a75040dad201f3c",
-    "sha1": "4f7d8dada4d2db6b68030efdc9244ceaa1b31f95",
-    "sha256": "6e34ee6843be6998383a176d2f7966fb17c5757c600e4959283380904d869f34"
-  },
-  {
-    "path": "JOE sources/joe-2.9.7-pre1/joe-2.9.7-pre1.tgz",
-    "size": 212402,
-    "modified": "2001-07-19T23:03:38Z",
-    "md5": "1ed6d4e0c3299bf9930dc2242982b714",
-    "sha1": "6c5313fa8e4eb23f99c89e31cdc460355724ee27",
-    "sha256": "ac12675cb7e27d8738fedb0434b288aa2884d6004f26e07ef8b170aac98eccce"
-  },
-  {
-    "path": "JOE sources/joe-2.9.7-pre3/joe-2.9.7-pre3.tgz",
-    "size": 268132,
-    "modified": "2001-10-29T07:53:40Z",
-    "md5": "e49a8467dd5e7dd7ad039811b0b573be",
-    "sha1": "ce0c587d2e6c03a1f584661aa0db5b81f02065ba",
-    "sha256": "4802aa2111cd9e704dd9edf75337e678047d25b26f32eed405ce98d2131ad45f"
-  },
-  {
-    "path": "JOE sources/joe-2.9.7/joe-2.9.7.tgz",
-    "size": 271691,
-    "modified": "2001-11-08T15:22:11Z",
-    "md5": "4d4dda277c6b65769ef99b4dfcde18a2",
-    "sha1": "157a706d8a1de57e3feb64dd0d9c113341a1b98b",
-    "sha256": "1737d0a7b4c53d1c41d01bd4de74e468b6ea26bbd7d449b5de2b9d684bd1c7cd"
-  },
-  {
-    "path": "JOE sources/joe-2.9.7pre2/joe-2.9.7-pre2.tgz",
-    "size": 247704,
-    "modified": "2001-10-16T16:35:26Z",
-    "md5": "10957417ac00dea817a3b0f1349cc435",
-    "sha1": "72fa876035d0556e9fa03ae62fccfacd53496e45",
-    "sha256": "7c8681a9370de5998370232b1889d2cd20f7ba457cc88e6d52c89f332492eadc"
-  },
-  {
-    "path": "JOE sources/joe-2.9.8-pre1/joe-2.9.8-pre1.tgz",
-    "size": 260652,
-    "modified": "2001-12-14T09:34:49Z",
-    "md5": "ea66378192b194ebb565a927c86bacb2",
-    "sha1": "bd2c374520629defd6f33c921988ce5ac5814c01",
-    "sha256": "7243d215686f96855baa82d008fc83896d6e6ec98d60d990cf7001d16afe41dd"
-  },
-  {
-    "path": "JOE sources/joe-2.9.8/joe-2.9.8.tar.gz",
-    "size": 283596,
-    "modified": "2003-05-05T07:42:00Z",
-    "md5": "c7c66cc641f53ba820f47a73c5b2377f",
-    "sha1": "a8772f6f4536f60fd4da31cdd1e384eb1c915b3b",
-    "sha256": "af1093a21f54d3c63278af7ac4b2479cc78afbf75dec6862eda6c19eb8b198a1"
-  },
-  {
-    "path": "JOE sources/joe-3.0/joe-3.0.tar.gz",
-    "size": 310584,
-    "modified": "2004-04-23T18:06:27Z",
-    "md5": "05395f2f8566351d660c48390cf31dc6",
-    "sha1": "5e1b3e1c9b967f8008c0b8f443d1edec8069bcc3",
-    "sha256": "3675e282e9f9a2a317b44f7e8f7ad13c61639c38be0f1e99ef1690a9a4aeb56f"
-  },
-  {
-    "path": "JOE sources/joe-3.1/joe-3.1.tar.gz",
-    "size": 381201,
-    "modified": "2004-05-29T12:44:38Z",
-    "md5": "2a6ef018870fca9b7df85401994fb0e0",
-    "sha1": "52b8ce32e94b2269c7723a80892f8adf6b653017",
-    "sha256": "252390e4bc687957f09f334095904c8cc53b39c7b663ed47861ae1d11aef5946"
-  },
-  {
-    "path": "JOE sources/joe-3.2/joe-3.2.tar.gz",
-    "size": 431843,
-    "modified": "2005-03-22T03:58:46Z",
-    "md5": "07e8077ee4562256bb6a2bf03e3071c2",
-    "sha1": "ae0fb0c6e228af4432aa2e0a534fb7048274974d",
-    "sha256": "8bc493dac57be8774826867c08283324763f97ac53d45d544122da4b80bb79cf"
-  },
-  {
-    "path": "JOE sources/joe-3.3/joe-3.3.tar.gz",
-    "size": 478218,
-    "modified": "2005-05-17T22:37:51Z",
-    "md5": "02221716679c039c5da00c275d61dbf4",
-    "sha1": "f961fe68fa7c11a8d2334b15028661fb46a2d773",
-    "sha256": "80d13c552488c3bcf7d8ae1d71a94a17bea5935e9a23925b02e664252d293c39"
-  },
-  {
-    "path": "JOE sources/joe-3.4/joe-3.4.tar.gz",
-    "size": 590679,
-    "modified": "2006-05-30T18:14:40Z",
-    "md5": "068d21205a12c6d5bbb02c55cda342ee",
-    "sha1": "8c044130b48dce0768880605ee2b5dac102ebbd1",
-    "sha256": "802cf016fe0077a4567c70ba2221b59f2f1e341444fbe6d4280c52c7c8f7bbc3"
-  },
-  {
-    "path": "JOE sources/joe-3.5/joe-3.5.tar.gz",
-    "size": 613815,
-    "modified": "2006-07-20T19:45:35Z",
-    "md5": "9bdffecce7ef910feaa06452d48843de",
-    "sha1": "aeee6bb71ed1e9b9c9a2a64d8e078a06245957e5",
-    "sha256": "a295f1c5e0cb0f0ae0446c419a248517cb04ae1881f982964a7a7595cde9f2e6"
-  },
-  {
-    "path": "JOE sources/joe-3.6/joe-3.6.tar.gz",
-    "size": 662767,
-    "modified": "2008-10-27T02:03:58Z",
-    "md5": "0e48931e116d659f71f1f552947f9842",
-    "sha1": "f0976b1dc360ff45e35e7204e0290a5c2eb02806",
-    "sha256": "3fc26cea065f9908bfee840b775cf428e4e5abd7ce0ddac6b89e59b983150251"
-  },
-  {
-    "path": "JOE sources/joe-3.7/joe-3.7.tar.gz",
-    "size": 696036,
-    "modified": "2008-11-03T00:53:31Z",
-    "md5": "66de1b073e869ba12abbfcde3885c577",
-    "sha1": "54398578886d4a3d325aece52c308a939d31101d",
-    "sha256": "cae456e1ad5a8c1d3c94920a3416c2347277739b260e3494d3bc0f2b9b73106f"
-  },
-  {
-    "path": "JOE sources/joe-3.8/joe-3.8.tar.gz",
-    "size": 804013,
-    "modified": "2015-03-22T15:53:25Z",
-    "md5": "6bc642ed5a0d15f24b51ee42fdf78505",
-    "sha1": "375569ef711e25bb733d6df365ac6d5359b13445",
-    "sha256": "595eea7b7641a3a395e763b586fdfc61dbb776cc4281cfba3438dd35cfdda2d0"
-  },
-  {
-    "path": "JOE sources/joe-4.0/joe-4.0.tar.gz",
-    "size": 838783,
-    "modified": "2015-03-22T15:53:52Z",
-    "md5": "3c3b6d5089a29ddc746ee89bab59286e",
-    "sha1": "a51827c8c61c3cb09a038d8f6670efe84e144927",
-    "sha256": "c556adff77fd97bf1b86198de6cb82e0b92cda18579c4fef6c83b608d2ed2915"
-  },
-  {
-    "path": "JOE sources/joe-4.1/joe-4.1.tar.gz",
-    "size": 1292957,
-    "modified": "2015-09-08T04:47:24Z",
-    "md5": "b8c9ab4295e3208ddbbaa9c1141564f9",
-    "sha1": "18004847c9c8863872d81f0bc1242dd35c0a5826",
-    "sha256": "816211b2bd951f792de3602afd74ea4b51612fffdd9bc24a7808660053fef6db"
-  },
-  {
-    "path": "JOE sources/joe-4.2/joe-4.2.tar.gz",
-    "size": 1341048,
-    "modified": "2016-03-06T19:45:42Z",
-    "md5": "0a70057cc4493320f9838822451857ef",
-    "sha1": "6fa4e0729eab9be7dc6ff9b3027b502de3afb449",
-    "sha256": "bc5da64bc5683ab7b2962a33214b3537ea17ff6528a3c60ba170359e31e86974"
-  },
-  {
-    "path": "JOE sources/joe-4.3/joe-4.3.tar.gz",
-    "size": 1270523,
-    "modified": "2016-08-31T14:55:16Z",
-    "md5": "5a167f5e88e62c77bb42b0145d72c466",
-    "sha1": "24f704000d3cadd5bc2277457d6333ae59a32a1b",
-    "sha256": "985d6a8f943a06e64165996c24d7fecaeae8c59efb52998a49b3fb4b8a3e26e1"
-  },
-  {
-    "path": "JOE sources/joe-4.4/joe-4.4.tar.gz",
-    "size": 1350062,
-    "modified": "2017-01-22T20:18:19Z",
-    "md5": "59e63debe60b456a6ee5c0c27a756a47",
-    "sha1": "aedf1ac9e6b91053aa26c70e7bba5bbd8136f033",
-    "sha256": "a5704828bbca29acb9e200414fef522c66cdf9ce28150f402d6767da43460979"
-  },
-  {
-    "path": "JOE sources/joe-4.5/joe-4.5.tar.gz",
-    "size": 1275486,
-    "modified": "2017-09-24T12:36:40Z",
-    "md5": "a12ae7621ef2cc4e2c4e1a514959440e",
-    "sha1": "5adbc418f183850e4f8453fce6606b6585ff5b0e",
-    "sha256": "51104aa34d8650be3fa49f2204672a517688c9e6ec47e68f1ea85de88e36cadf"
-  },
-  {
-    "path": "JOE sources/joe-4.6/joe-4.6.tar.gz",
-    "size": 1895046,
-    "modified": "2018-01-10T16:32:35Z",
-    "md5": "9017484e6116830d846678b625ea5c43",
-    "sha1": "da7712333f676cfb5ae9f3565fd2225c5a2185ca",
-    "sha256": "495a0a61f26404070fe8a719d80406dc7f337623788e445b92a9f6de512ab9de"
-  },
-  {
-    "path": "JOE sources/joe-4.7/joe-4.7.tar.gz",
-    "size": 1973126,
-    "modified": "2026-04-08T16:44:15Z",
-    "md5": "6e8a0443077a8bbef273da3a527ef42b",
-    "sha1": "c35a3a925f9c9f698dff2e49b1ab40dd57cb28b4",
-    "sha256": "712b23a83a3757a93d2b4a76325b9dabba554c182b209d2675537c272867fcba"
-  },
-  {
-    "path": "JOE sources/joe-4.8/joe-4.8.tar.gz",
-    "size": 1973683,
-    "modified": "2026-04-23T15:25:17Z",
-    "md5": "c7775e557f97036a162312e2bd33a4d6",
-    "sha1": "6d24f5426713897a7bac5f37aa8a5abd90c39e91",
-    "sha256": "6995b28ee20dcdbbcb5a45a4c110642dc96d67748aea27450c74cdb4dd07cc20"
-  },
-  {
-    "path": "OldFiles/joe-2.9.6-1.i386.rpm",
-    "size": 123763,
-    "modified": "2001-04-26T12:18:30Z",
-    "md5": "4086f61788feb6c5120a363f92c3af40",
-    "sha1": "b2d6863f3a5f98508d33846fcefc1586c4467d01",
-    "sha256": "6151a68b33928ab82ee2e4c5813685c0e4abd8960a3fde07305d5b353cc4aa2e"
-  },
-  {
-    "path": "OldFiles/joe-2.9.6-2.i386.deb",
-    "size": 121680,
-    "modified": "2001-04-26T12:07:23Z",
-    "md5": "d827371e9c94a561a0617537bebf50dd",
-    "sha1": "26d9040c82e356fb165edaac02128c9f9708596d",
-    "sha256": "913875a8e429513d0f550771deaf370b00b3f455207bb0319e1dd884e5c43e48"
-  },
-  {
-    "path": "OldFiles/joe-2.9.6-pre-0.tgz",
+    "path": "sources/joe-2.9.6-pre/joe-2.9.6-pre-0.tgz",
     "size": 229857,
     "modified": "2001-04-03T10:42:20Z",
     "md5": "8d30729f4b459fa4a372b1abb0df060a",
@@ -737,7 +585,7 @@
     "sha256": "6adf01a17de23ada88834eac0923a395d0ec4552164f327eec181ba57d0a828a"
   },
   {
-    "path": "OldFiles/joe-2.9.6-pre1.tgz",
+    "path": "sources/joe-2.9.6-pre/joe-2.9.6-pre1.tgz",
     "size": 231297,
     "modified": "2001-04-04T12:51:47Z",
     "md5": "b2a8efd1149ea9f7fe1bd5675fb820e1",
@@ -745,7 +593,7 @@
     "sha256": "4146fff2a4027c3d7c44b18352717761c6b30a0fe51ee3ed9d5d5f25e4fca428"
   },
   {
-    "path": "OldFiles/joe-2.9.6-pre2.tgz",
+    "path": "sources/joe-2.9.6-pre/joe-2.9.6-pre2.tgz",
     "size": 217669,
     "modified": "2001-04-11T10:31:03Z",
     "md5": "113f263746eac37cbf7d6e7258c2c3a0",
@@ -753,35 +601,219 @@
     "sha256": "7ac9ceabd211f8d5e13731731970d8c96166a534513b525895e34b2eebe2e824"
   },
   {
-    "path": "OldFiles/joe-2.9.6-slack.tgz",
-    "size": 14934,
-    "modified": "2001-04-28T19:11:23Z",
-    "md5": "e79a8798d3d90e2959b17d2b6e934e4e",
-    "sha1": "f3dd577b0df48605547942f0ff9ceb92a67d4941",
-    "sha256": "e87dfbae02d61c1838c04e00862341f0fdc1a6aecd49ffeda343e827bd3be9ca"
+    "path": "sources/joe-2.9.6/joe-2.9.6.tgz",
+    "size": 214068,
+    "modified": "2001-04-19T16:06:04Z",
+    "md5": "304084bd8e32ec3a4ac2d90bbfef19b3",
+    "sha1": "127079e9ef4c726c805d11a5829b3773a02fa90d",
+    "sha256": "25bc27fbdb2f0e775dbe831d5d466aa363f35888fa342319b2d2716b838c2151"
   },
   {
-    "path": "OldFiles/joe-2.9.6-win32.zip",
-    "size": 385367,
-    "modified": "2001-04-19T12:31:42Z",
-    "md5": "835bc105c3e5c506d686ee5b2c6bc314",
-    "sha1": "d9ccb02935e9ce2e31ff59ebf9fb646b3b7d7b54",
-    "sha256": "5c7884f9b9f5721cc82b7295dc43e5679da1aff1189253f43b507a2842a3c8de"
+    "path": "sources/joe-2.9.7-pre/joe-2.9.7-pre0.tgz",
+    "size": 211760,
+    "modified": "2001-07-03T19:26:16Z",
+    "md5": "40851a16c847db0e3a75040dad201f3c",
+    "sha1": "4f7d8dada4d2db6b68030efdc9244ceaa1b31f95",
+    "sha256": "6e34ee6843be6998383a176d2f7966fb17c5757c600e4959283380904d869f34"
   },
   {
-    "path": "OldFiles/joe-2.9.6re2-win32.zip",
-    "size": 438597,
-    "modified": "2001-04-24T10:42:53Z",
-    "md5": "784ee97b4ee952e53e3317babd5b90b7",
-    "sha1": "3a133178369db18370b7cd1db232dc79c657de05",
-    "sha256": "d96fa8e87b7807b2a57dd66071fd8d54bacf410131fff62781ea07a58fa51d50"
+    "path": "sources/joe-2.9.7-pre/joe-2.9.7-pre1.tgz",
+    "size": 212402,
+    "modified": "2001-07-19T23:03:38Z",
+    "md5": "1ed6d4e0c3299bf9930dc2242982b714",
+    "sha1": "6c5313fa8e4eb23f99c89e31cdc460355724ee27",
+    "sha256": "ac12675cb7e27d8738fedb0434b288aa2884d6004f26e07ef8b170aac98eccce"
   },
   {
-    "path": "OldFiles/joe-2.9.8-MacOSX.pkg.tgz",
-    "size": 286075,
-    "modified": "2003-10-27T14:31:43Z",
-    "md5": "f989918705c3e06b324ca06f5f5e5f64",
-    "sha1": "2f240982ae38cd512de4ab9e4c81c2f09a9d809b",
-    "sha256": "89acea6e0a7ee11d37998cb15ad5de80fe213d844bea9b9d5cef29596e40bbc2"
+    "path": "sources/joe-2.9.7-pre/joe-2.9.7-pre2.tgz",
+    "size": 247704,
+    "modified": "2001-10-16T16:35:26Z",
+    "md5": "10957417ac00dea817a3b0f1349cc435",
+    "sha1": "72fa876035d0556e9fa03ae62fccfacd53496e45",
+    "sha256": "7c8681a9370de5998370232b1889d2cd20f7ba457cc88e6d52c89f332492eadc"
+  },
+  {
+    "path": "sources/joe-2.9.7-pre/joe-2.9.7-pre3.tgz",
+    "size": 268132,
+    "modified": "2001-10-29T07:53:40Z",
+    "md5": "e49a8467dd5e7dd7ad039811b0b573be",
+    "sha1": "ce0c587d2e6c03a1f584661aa0db5b81f02065ba",
+    "sha256": "4802aa2111cd9e704dd9edf75337e678047d25b26f32eed405ce98d2131ad45f"
+  },
+  {
+    "path": "sources/joe-2.9.7/joe-2.9.7.tgz",
+    "size": 271691,
+    "modified": "2001-11-08T15:22:11Z",
+    "md5": "4d4dda277c6b65769ef99b4dfcde18a2",
+    "sha1": "157a706d8a1de57e3feb64dd0d9c113341a1b98b",
+    "sha256": "1737d0a7b4c53d1c41d01bd4de74e468b6ea26bbd7d449b5de2b9d684bd1c7cd"
+  },
+  {
+    "path": "sources/joe-2.9.8-pre/joe-2.9.8-pre1.tgz",
+    "size": 260652,
+    "modified": "2001-12-14T09:34:49Z",
+    "md5": "ea66378192b194ebb565a927c86bacb2",
+    "sha1": "bd2c374520629defd6f33c921988ce5ac5814c01",
+    "sha256": "7243d215686f96855baa82d008fc83896d6e6ec98d60d990cf7001d16afe41dd"
+  },
+  {
+    "path": "sources/joe-2.9.8/joe-2.9.8.tar.gz",
+    "size": 283596,
+    "modified": "2003-05-05T07:42:00Z",
+    "md5": "c7c66cc641f53ba820f47a73c5b2377f",
+    "sha1": "a8772f6f4536f60fd4da31cdd1e384eb1c915b3b",
+    "sha256": "af1093a21f54d3c63278af7ac4b2479cc78afbf75dec6862eda6c19eb8b198a1"
+  },
+  {
+    "path": "sources/joe-2.9/joe-2.9.tgz",
+    "size": 199269,
+    "modified": "2001-03-23T14:21:05Z",
+    "md5": "87101de9d3ef83f6f3e8e51d9ffc8881",
+    "sha1": "38668aa4f400c1c7da00d207895de7bebf30ed54",
+    "sha256": "cba1bd027e55a8a6598c33546a9dec697cc893654c6a2f756008e9ad51fead57"
+  },
+  {
+    "path": "sources/joe-3.0/joe-3.0.tar.gz",
+    "size": 310584,
+    "modified": "2004-04-23T18:06:27Z",
+    "md5": "05395f2f8566351d660c48390cf31dc6",
+    "sha1": "5e1b3e1c9b967f8008c0b8f443d1edec8069bcc3",
+    "sha256": "3675e282e9f9a2a317b44f7e8f7ad13c61639c38be0f1e99ef1690a9a4aeb56f"
+  },
+  {
+    "path": "sources/joe-3.1/joe-3.1.tar.gz",
+    "size": 381201,
+    "modified": "2004-05-29T12:44:38Z",
+    "md5": "2a6ef018870fca9b7df85401994fb0e0",
+    "sha1": "52b8ce32e94b2269c7723a80892f8adf6b653017",
+    "sha256": "252390e4bc687957f09f334095904c8cc53b39c7b663ed47861ae1d11aef5946"
+  },
+  {
+    "path": "sources/joe-3.2/joe-3.2.tar.gz",
+    "size": 431843,
+    "modified": "2005-03-22T03:58:46Z",
+    "md5": "07e8077ee4562256bb6a2bf03e3071c2",
+    "sha1": "ae0fb0c6e228af4432aa2e0a534fb7048274974d",
+    "sha256": "8bc493dac57be8774826867c08283324763f97ac53d45d544122da4b80bb79cf"
+  },
+  {
+    "path": "sources/joe-3.3/joe-3.3.tar.gz",
+    "size": 478218,
+    "modified": "2005-05-17T22:37:51Z",
+    "md5": "02221716679c039c5da00c275d61dbf4",
+    "sha1": "f961fe68fa7c11a8d2334b15028661fb46a2d773",
+    "sha256": "80d13c552488c3bcf7d8ae1d71a94a17bea5935e9a23925b02e664252d293c39"
+  },
+  {
+    "path": "sources/joe-3.4/joe-3.4.tar.gz",
+    "size": 590679,
+    "modified": "2006-05-30T18:14:40Z",
+    "md5": "068d21205a12c6d5bbb02c55cda342ee",
+    "sha1": "8c044130b48dce0768880605ee2b5dac102ebbd1",
+    "sha256": "802cf016fe0077a4567c70ba2221b59f2f1e341444fbe6d4280c52c7c8f7bbc3"
+  },
+  {
+    "path": "sources/joe-3.5/joe-3.5.tar.gz",
+    "size": 613815,
+    "modified": "2006-07-20T19:45:35Z",
+    "md5": "9bdffecce7ef910feaa06452d48843de",
+    "sha1": "aeee6bb71ed1e9b9c9a2a64d8e078a06245957e5",
+    "sha256": "a295f1c5e0cb0f0ae0446c419a248517cb04ae1881f982964a7a7595cde9f2e6"
+  },
+  {
+    "path": "sources/joe-3.6/joe-3.6.tar.gz",
+    "size": 662767,
+    "modified": "2008-10-27T02:03:58Z",
+    "md5": "0e48931e116d659f71f1f552947f9842",
+    "sha1": "f0976b1dc360ff45e35e7204e0290a5c2eb02806",
+    "sha256": "3fc26cea065f9908bfee840b775cf428e4e5abd7ce0ddac6b89e59b983150251"
+  },
+  {
+    "path": "sources/joe-3.7/joe-3.7.tar.gz",
+    "size": 696036,
+    "modified": "2008-11-03T00:53:31Z",
+    "md5": "66de1b073e869ba12abbfcde3885c577",
+    "sha1": "54398578886d4a3d325aece52c308a939d31101d",
+    "sha256": "cae456e1ad5a8c1d3c94920a3416c2347277739b260e3494d3bc0f2b9b73106f"
+  },
+  {
+    "path": "sources/joe-3.8/joe-3.8.tar.gz",
+    "size": 804013,
+    "modified": "2015-03-22T15:53:25Z",
+    "md5": "6bc642ed5a0d15f24b51ee42fdf78505",
+    "sha1": "375569ef711e25bb733d6df365ac6d5359b13445",
+    "sha256": "595eea7b7641a3a395e763b586fdfc61dbb776cc4281cfba3438dd35cfdda2d0"
+  },
+  {
+    "path": "sources/joe-4.0/joe-4.0.tar.gz",
+    "size": 838783,
+    "modified": "2015-03-22T15:53:52Z",
+    "md5": "3c3b6d5089a29ddc746ee89bab59286e",
+    "sha1": "a51827c8c61c3cb09a038d8f6670efe84e144927",
+    "sha256": "c556adff77fd97bf1b86198de6cb82e0b92cda18579c4fef6c83b608d2ed2915"
+  },
+  {
+    "path": "sources/joe-4.1/joe-4.1.tar.gz",
+    "size": 1292957,
+    "modified": "2015-09-08T04:47:24Z",
+    "md5": "b8c9ab4295e3208ddbbaa9c1141564f9",
+    "sha1": "18004847c9c8863872d81f0bc1242dd35c0a5826",
+    "sha256": "816211b2bd951f792de3602afd74ea4b51612fffdd9bc24a7808660053fef6db"
+  },
+  {
+    "path": "sources/joe-4.2/joe-4.2.tar.gz",
+    "size": 1341048,
+    "modified": "2016-03-06T19:45:42Z",
+    "md5": "0a70057cc4493320f9838822451857ef",
+    "sha1": "6fa4e0729eab9be7dc6ff9b3027b502de3afb449",
+    "sha256": "bc5da64bc5683ab7b2962a33214b3537ea17ff6528a3c60ba170359e31e86974"
+  },
+  {
+    "path": "sources/joe-4.3/joe-4.3.tar.gz",
+    "size": 1270523,
+    "modified": "2016-08-31T14:55:16Z",
+    "md5": "5a167f5e88e62c77bb42b0145d72c466",
+    "sha1": "24f704000d3cadd5bc2277457d6333ae59a32a1b",
+    "sha256": "985d6a8f943a06e64165996c24d7fecaeae8c59efb52998a49b3fb4b8a3e26e1"
+  },
+  {
+    "path": "sources/joe-4.4/joe-4.4.tar.gz",
+    "size": 1350062,
+    "modified": "2017-01-22T20:18:19Z",
+    "md5": "59e63debe60b456a6ee5c0c27a756a47",
+    "sha1": "aedf1ac9e6b91053aa26c70e7bba5bbd8136f033",
+    "sha256": "a5704828bbca29acb9e200414fef522c66cdf9ce28150f402d6767da43460979"
+  },
+  {
+    "path": "sources/joe-4.5/joe-4.5.tar.gz",
+    "size": 1275486,
+    "modified": "2017-09-24T12:36:40Z",
+    "md5": "a12ae7621ef2cc4e2c4e1a514959440e",
+    "sha1": "5adbc418f183850e4f8453fce6606b6585ff5b0e",
+    "sha256": "51104aa34d8650be3fa49f2204672a517688c9e6ec47e68f1ea85de88e36cadf"
+  },
+  {
+    "path": "sources/joe-4.6/joe-4.6.tar.gz",
+    "size": 1895046,
+    "modified": "2018-01-10T16:32:35Z",
+    "md5": "9017484e6116830d846678b625ea5c43",
+    "sha1": "da7712333f676cfb5ae9f3565fd2225c5a2185ca",
+    "sha256": "495a0a61f26404070fe8a719d80406dc7f337623788e445b92a9f6de512ab9de"
+  },
+  {
+    "path": "sources/joe-4.7/joe-4.7.tar.gz",
+    "size": 1973126,
+    "modified": "2026-04-08T16:44:15Z",
+    "md5": "6e8a0443077a8bbef273da3a527ef42b",
+    "sha1": "c35a3a925f9c9f698dff2e49b1ab40dd57cb28b4",
+    "sha256": "712b23a83a3757a93d2b4a76325b9dabba554c182b209d2675537c272867fcba"
+  },
+  {
+    "path": "sources/joe-4.8/joe-4.8.tar.gz",
+    "size": 1973683,
+    "modified": "2026-04-23T15:25:17Z",
+    "md5": "c7775e557f97036a162312e2bd33a4d6",
+    "sha1": "6d24f5426713897a7bac5f37aa8a5abd90c39e91",
+    "sha256": "6995b28ee20dcdbbcb5a45a4c110642dc96d67748aea27450c74cdb4dd07cc20"
   }
 ]
