@@ -1,13 +1,5 @@
 [
   {
-    "path": "binaries",
-    "size": 0,
-    "modified": "2026-06-11T09:19:08Z",
-    "md5": "d41d8cd98f00b204e9800998ecf8427e",
-    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
     "path": "binaries/old/JOE for BeOS_i386/joe-2.9.8-pre1/joe-2.9.8pre1-beos-bin.tar.gz",
     "size": 157951,
     "modified": "2002-04-26T08:37:34Z",
@@ -505,14 +497,6 @@
     "sha256": "637abcb142fa14ba7e0233c626fd68e91ca2eaf2f7045bdd704f50a5ef1c9f7a"
   },
   {
-    "path": "misc",
-    "size": 0,
-    "modified": "2026-06-11T09:19:08Z",
-    "md5": "d41d8cd98f00b204e9800998ecf8427e",
-    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
     "path": "misc/Historic/joehist-1.tar.bz2",
     "size": 453971,
     "modified": "2006-06-06T02:33:09Z",
@@ -527,14 +511,6 @@
     "md5": "37ce6e9ab613501e72c7fdc54a79609e",
     "sha1": "306ca6e163bf62a51ebf9f82788797adeb2a5379",
     "sha256": "ac63f1a59d0203e7274c6e89ea0950ecfefb679cb291c7c821861f66805c0278"
-  },
-  {
-    "path": "sources",
-    "size": 0,
-    "modified": "2026-06-11T09:19:09Z",
-    "md5": "d41d8cd98f00b204e9800998ecf8427e",
-    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
     "path": "sources/joe-2.8/joe2.8.tar.gz",
