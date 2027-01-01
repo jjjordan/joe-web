@@ -50,26 +50,87 @@ pulled.  Markdowns are pulled from release tags in that repository.
 
 ## Release management
 
-The `versions.yml` file specifies releases, the paths of their downloads on R2,
-and release tags. To add a release, upload its files and update the index as
-described under "Downloads", add it to `versions.yml`, and then rerun
-`npm run build` as above. The build fails if a download isn't in the index.
+A release is published in two steps: the files go to R2 and SourceForge, and
+then the site is updated to list them. One script does the uploads and the
+changes to the site. It's the same for the source release and the Windows
+version, which usually comes later:
+
+```sh
+	# Source: give it the tarball from "make dist"
+	% npm run release -- 4.9 ../joe/joe-4.9.tar.gz
+
+	# Windows: give it a folder with all of the files
+	% npm run release -- 4.9 ../joewin-4.9/
+```
+
+Push the release's tag to the JOE repository first, `releases/joe-4.9` or
+`releases/joe-4.9-windows`, since the site gets the manual and release notes
+from it. The script then
+
+1. checks the files and the tag, shows what it's going to upload, and asks
+   before doing anything,
+2. uploads the files to R2,
+3. updates `data/files.json`, and adds the release to `versions.yml`,
+4. uploads the files to SourceForge with `rsync`,
+5. shows the commands to commit and push the changes, which publishes them.
+
+Use `npm run dev` before the last step to preview the site. If something fails,
+run the same command again and it will continue where it left off. It never
+replaces a file that is already published on R2 with a different one.
+
+The release is dated today unless `--date 2027-02-01` is given. Use
+`--no-sourceforge` to skip SourceForge. Announcements, and choosing the default
+download on SourceForge, still have to be done by hand.
+
+### Windows files
+
+The whole folder is uploaded as it is, so it should look like the previous
+releases:
+
+```
+joewin-4.9.msi              Required, the installer
+joewin-4.9-src.zip          Required, the source
+Standalone/*.exe            Optional, linked as the standalone version
+dbg/joewin-4.9-pdb.zip      Optional, as is anything else
+```
+
+### One-time setup
+
+The script needs `rsync`, SSH access to SourceForge, and a `.env` file in this
+folder. It's ignored by Git, and must never be committed:
+
+```sh
+CLOUDFLARE_ACCOUNT_ID=...
+R2_ACCESS_KEY_ID=...
+R2_SECRET_ACCESS_KEY=...
+SFUSER=your-sourceforge-user
+```
+
+Create the key in the Cloudflare dashboard under R2's API tokens, with "Object
+Read & Write" permission on only the `downloads` bucket. Each person should
+have their own.
+
+### By hand
+
+`versions.yml` has the dates, paths on R2, and tags of each release. To do
+without the script, upload the files, run `npm run sync-files`, and then add
+the release there. The build fails if a download isn't in the index.
 
 ## Downloads
 
 The pages under `/files/` are generated from `data/files.json`, an index of
 the R2 bucket that holds the released files. It is committed so that the site
-can be built without access to the bucket. To add files, upload them with
-`rclone` (which keeps their original dates in the `mtime` metadata), then
-update the index and commit it:
+can be built without access to the bucket. Releases are added to it by the
+release script. For anything else, upload the files with `rclone` (which keeps
+their original dates in the `mtime` metadata), then update the index and commit
+it:
 
 ```sh
-	% export CLOUDFLARE_ACCOUNT_ID=... R2_ACCESS_KEY_ID=... R2_SECRET_ACCESS_KEY=...
 	% npm run sync-files
 ```
 
-This needs an R2 API token with "Object Read only" permission on that one
-bucket. Deploys from `main` also sync first, without committing, if the
+This uses the same `.env` file as releases, but a token with "Object Read only"
+permission is enough. Deploys from `main` also sync first, without committing, if the
 `R2_ACCESS_KEY_ID` and `R2_SECRET_ACCESS_KEY` repository secrets are set. To
 list new files without a commit, run the "Publish site" workflow by hand.
 

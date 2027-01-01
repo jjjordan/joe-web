@@ -4,36 +4,13 @@
 import fs from 'node:fs/promises';
 
 import { matchSourceforge } from '../lib/downloads.js';
-import { buildIndex, connect } from '../lib/r2.js';
+import { buildIndex, connectFromEnv } from '../lib/r2.js';
 
 const INDEX = new URL('../data/files.json', import.meta.url);
 const SNAPSHOT = new URL('../data/sourceforge-downloads.json', import.meta.url);
-const CONFIG = new URL('../data/downloads.config.json', import.meta.url);
-
-const env = process.env;
-const bucket = env.R2_BUCKET || JSON.parse(await fs.readFile(CONFIG, 'utf8')).bucket;
-const account = env.CLOUDFLARE_ACCOUNT_ID;
-const endpoint = env.R2_ENDPOINT || (account && `https://${account}.r2.cloudflarestorage.com`);
-
-const missing = Object.entries({
-    'bucket (in data/downloads.config.json)': bucket,
-    CLOUDFLARE_ACCOUNT_ID: endpoint,
-    R2_ACCESS_KEY_ID: env.R2_ACCESS_KEY_ID,
-    R2_SECRET_ACCESS_KEY: env.R2_SECRET_ACCESS_KEY,
-}).filter(([, value]) => !value).map(([name]) => name);
-
-if (missing.length) {
-    console.error(`Can't sync files, missing: ${missing.join(', ')}`);
-    process.exit(1);
-}
 
 const previous = JSON.parse(await fs.readFile(INDEX, 'utf8'));
-const files = await buildIndex(connect({
-    endpoint,
-    bucket,
-    accessKeyId: env.R2_ACCESS_KEY_ID,
-    secretAccessKey: env.R2_SECRET_ACCESS_KEY,
-}), previous);
+const files = await buildIndex(await connectFromEnv(), previous);
 
 await fs.writeFile(INDEX, JSON.stringify(files, null, 2) + '\n');
 

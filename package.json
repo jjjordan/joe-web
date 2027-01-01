@@ -8,8 +8,9 @@
     "dev:public": "npx @11ty/eleventy --serve -- --public",
     "dev:functions": "npm run build && npx wrangler d1 execute joe-downloads --local --config db/wrangler.toml --persist-to .wrangler/state --file db/schema.sql --yes && npx wrangler pages dev _site --d1 DB=local-joe-downloads --persist-to .wrangler/state",
     "build": "npx @11ty/eleventy",
+    "release": "node --env-file-if-exists=.env scripts/release.js",
     "setup:cloudflare": "node scripts/setup-cloudflare.js",
-    "sync-files": "node scripts/sync-files.js",
+    "sync-files": "node --env-file-if-exists=.env scripts/sync-files.js",
     "test": "node --test"
   },
   "author": "John J. Jordan <jj@jjjordan.io>",
@@ -27,7 +28,8 @@
     "moment": "^2.30.1",
     "sass": "1.78.0",
     "tocbot": "^4.36.8",
-    "urijs": "^1.19.11"
+    "urijs": "^1.19.11",
+    "yaml": "^2.9.1"
   },
   "type": "module"
 }
